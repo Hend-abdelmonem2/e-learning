@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "N1m9hUBqDvo=",
+  "success": true,
+  "projectFilePath": "D:\\my projects\\EduMultiTenant\\Migrator\\Migrator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dell\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
