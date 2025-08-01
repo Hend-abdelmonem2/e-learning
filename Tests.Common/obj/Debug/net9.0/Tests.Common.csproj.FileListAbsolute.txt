@@ -1,0 +1,12 @@
+D:\my projects\EduMultiTenant\Tests.Common\bin\Debug\net9.0\Tests.Common.deps.json
+D:\my projects\EduMultiTenant\Tests.Common\bin\Debug\net9.0\Tests.Common.dll
+D:\my projects\EduMultiTenant\Tests.Common\bin\Debug\net9.0\Tests.Common.pdb
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\Tests.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\Tests.Common.AssemblyInfoInputs.cache
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\Tests.Common.AssemblyInfo.cs
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\Tests.Common.csproj.CoreCompileInputs.cache
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\Tests.Common.sourcelink.json
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\Tests.Common.dll
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\refint\Tests.Common.dll
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\Tests.Common.pdb
+D:\my projects\EduMultiTenant\Tests.Common\obj\Debug\net9.0\ref\Tests.Common.dll
