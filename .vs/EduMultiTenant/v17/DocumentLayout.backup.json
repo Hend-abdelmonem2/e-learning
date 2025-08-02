@@ -172,7 +172,7 @@
               "RelativeDocumentMoniker": "Services.HostAPI\\Program.cs",
               "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Program.cs",
               "RelativeToolTip": "Services.HostAPI\\Program.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-02T16:23:18.057Z",
               "EditorCaption": ""
@@ -307,8 +307,7 @@
               "RelativeToolTip": "Services.HostAPI\\appsettings.json",
               "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-01T19:49:35.425Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:49:35.425Z"
             },
             {
               "$type": "Document",
