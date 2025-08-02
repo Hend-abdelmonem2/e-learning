@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\my projects\\EduMultiTenant\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -142,7 +146,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 14,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -162,7 +166,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Program.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Program.cs",
+              "RelativeToolTip": "Services.HostAPI\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T16:23:18.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "EmailVerification.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\EmailVerification.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\User\\EmailVerification.cs",
@@ -170,12 +187,11 @@
               "RelativeToolTip": "Domain\\Entities\\User\\EmailVerification.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:58:52.254Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:58:52.254Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "RefreshToken.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\RefreshToken.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\User\\RefreshToken.cs",
@@ -183,12 +199,11 @@
               "RelativeToolTip": "Domain\\Entities\\User\\RefreshToken.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:58:46.612Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:58:46.612Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "OtpService.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\OTPService\\OtpService.cs",
               "RelativeDocumentMoniker": "Presestance\\OTPService\\OtpService.cs",
@@ -196,12 +211,11 @@
               "RelativeToolTip": "Presestance\\OTPService\\OtpService.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:58:32.452Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:58:32.452Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "AuthorizationChecker.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Configurations\\Authorization\\AuthorizationChecker.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Configurations\\Authorization\\AuthorizationChecker.cs",
@@ -209,12 +223,11 @@
               "RelativeToolTip": "Infrastructure\\Configurations\\Authorization\\AuthorizationChecker.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:54:59.87Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:54:59.87Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "RolesToPermissions.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\RolesToPermissions.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\User\\RolesToPermissions.cs",
@@ -222,12 +235,11 @@
               "RelativeToolTip": "Domain\\Entities\\User\\RolesToPermissions.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:53:49.856Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:53:49.856Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Permissions.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\Permissions.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\User\\Permissions.cs",
@@ -235,12 +247,11 @@
               "RelativeToolTip": "Domain\\Entities\\User\\Permissions.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:53:42.547Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:53:42.547Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "HasPermissionAttribute.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Configurations\\Authorization\\HasPermissionAttribute.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Configurations\\Authorization\\HasPermissionAttribute.cs",
@@ -248,12 +259,11 @@
               "RelativeToolTip": "Infrastructure\\Configurations\\Authorization\\HasPermissionAttribute.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:53:23.829Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:53:23.829Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "HasPermissionAuthorizationHandler.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Configurations\\Authorization\\HasPermissionAuthorizationHandler.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Configurations\\Authorization\\HasPermissionAuthorizationHandler.cs",
@@ -261,12 +271,11 @@
               "RelativeToolTip": "Infrastructure\\Configurations\\Authorization\\HasPermissionAuthorizationHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:53:22.454Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:53:22.454Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "HasPermissionAuthorizationRequirement.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Configurations\\Authorization\\HasPermissionAuthorizationRequirement.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Configurations\\Authorization\\HasPermissionAuthorizationRequirement.cs",
@@ -274,12 +283,11 @@
               "RelativeToolTip": "Infrastructure\\Configurations\\Authorization\\HasPermissionAuthorizationRequirement.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:53:18.278Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:53:18.278Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "AttributeAuthorizationHandler.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Configurations\\Authorization\\AttributeAuthorizationHandler.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Configurations\\Authorization\\AttributeAuthorizationHandler.cs",
@@ -287,25 +295,24 @@
               "RelativeToolTip": "Infrastructure\\Configurations\\Authorization\\AttributeAuthorizationHandler.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:52:37.938Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:52:37.938Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\appsettings.json",
               "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.json",
               "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\appsettings.json",
               "RelativeToolTip": "Services.HostAPI\\appsettings.json",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAACwAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2025-08-01T19:49:35.425Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "log-20250730.txt",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\logs\\log-20250730.txt",
               "RelativeDocumentMoniker": "Services.HostAPI\\logs\\log-20250730.txt",
@@ -313,12 +320,11 @@
               "RelativeToolTip": "Services.HostAPI\\logs\\log-20250730.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-08-01T19:49:28.355Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:49:28.355Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "log-20250729.txt",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\logs\\log-20250729.txt",
               "RelativeDocumentMoniker": "Services.HostAPI\\logs\\log-20250729.txt",
@@ -326,12 +332,11 @@
               "RelativeToolTip": "Services.HostAPI\\logs\\log-20250729.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-08-01T19:49:24.276Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:49:24.276Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "UserReposatory.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\User\\UserReposatory.cs",
               "RelativeDocumentMoniker": "Presestance\\Reposatories\\User\\UserReposatory.cs",
@@ -339,12 +344,11 @@
               "RelativeToolTip": "Presestance\\Reposatories\\User\\UserReposatory.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAgwDEAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:48:20.307Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:48:20.307Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "RolesToPermissionsConfigurations.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\EntityConfigurations\\RolesToPermissionsConfigurations.cs",
               "RelativeDocumentMoniker": "Presestance\\EntityConfigurations\\RolesToPermissionsConfigurations.cs",
@@ -352,12 +356,11 @@
               "RelativeToolTip": "Presestance\\EntityConfigurations\\RolesToPermissionsConfigurations.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:48:09.732Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:48:09.732Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "IUserReposatory.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Reposatories\\IUserReposatory.cs",
               "RelativeDocumentMoniker": "Application\\User\\Reposatories\\IUserReposatory.cs",
@@ -365,12 +368,11 @@
               "RelativeToolTip": "Application\\User\\Reposatories\\IUserReposatory.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:47:33.323Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:47:33.323Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "UserLoginHandlar.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Handlars\\UserLoginHandlar.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\UserLoginHandlar.cs",
@@ -378,12 +380,11 @@
               "RelativeToolTip": "Application\\User\\Handlars\\UserLoginHandlar.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:43:19.029Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:43:19.029Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "UserAppService.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\UserAppService.cs",
               "RelativeDocumentMoniker": "Application\\User\\UserAppService.cs",
@@ -391,12 +392,11 @@
               "RelativeToolTip": "Application\\User\\UserAppService.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAIwEMAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:42:19.494Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:42:19.494Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "TokensDto.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Response\\TokensDto.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Response\\TokensDto.cs",
@@ -404,12 +404,11 @@
               "RelativeToolTip": "Contract\\User\\Response\\TokensDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:41:08.998Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:41:08.998Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "OTPResponse.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Response\\OTPResponse.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Response\\OTPResponse.cs",
@@ -417,12 +416,11 @@
               "RelativeToolTip": "Contract\\User\\Response\\OTPResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:41:08.357Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:41:08.357Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "LoginRequest.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\LoginRequest.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Requests\\LoginRequest.cs",
@@ -430,12 +428,11 @@
               "RelativeToolTip": "Contract\\User\\Requests\\LoginRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:40:59.157Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:40:59.157Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "AppUser.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\AppUser.cs",
               "RelativeDocumentMoniker": "Domain\\Entities\\User\\AppUser.cs",
@@ -443,12 +440,11 @@
               "RelativeToolTip": "Domain\\Entities\\User\\AppUser.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T19:40:17.632Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T19:40:17.632Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "Domain.csproj",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Domain.csproj",
               "RelativeDocumentMoniker": "Domain\\Domain.csproj",
@@ -456,12 +452,11 @@
               "RelativeToolTip": "Domain\\Domain.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-01T09:22:56.3Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:22:56.3Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "Application.csproj",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\Application.csproj",
               "RelativeDocumentMoniker": "Application\\Application.csproj",
@@ -469,12 +464,11 @@
               "RelativeToolTip": "Application\\Application.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-01T09:22:50.439Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:22:50.439Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "IUserAppService.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Abstraction\\IUserAppService.cs",
               "RelativeDocumentMoniker": "Application\\User\\Abstraction\\IUserAppService.cs",
@@ -482,12 +476,11 @@
               "RelativeToolTip": "Application\\User\\Abstraction\\IUserAppService.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T09:22:10.247Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:22:10.247Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "DomainShared.csproj",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\DomainShared\\DomainShared.csproj",
               "RelativeDocumentMoniker": "DomainShared\\DomainShared.csproj",
@@ -495,12 +488,11 @@
               "RelativeToolTip": "DomainShared\\DomainShared.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-01T09:21:56.005Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:21:56.005Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "Infrastructure.csproj",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Infrastructure.csproj",
               "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
@@ -508,12 +500,11 @@
               "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-01T09:21:52.6Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:21:52.6Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "Migrator.csproj",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Migrator\\Migrator.csproj",
               "RelativeDocumentMoniker": "Migrator\\Migrator.csproj",
@@ -521,12 +512,11 @@
               "RelativeToolTip": "Migrator\\Migrator.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-01T09:21:49.839Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:21:49.839Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "Persistence.csproj",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Persistence.csproj",
               "RelativeDocumentMoniker": "Presestance\\Persistence.csproj",
@@ -534,12 +524,11 @@
               "RelativeToolTip": "Presestance\\Persistence.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-01T09:21:45.414Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:21:45.414Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "Presentation.csproj",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presentation\\Presentation.csproj",
               "RelativeDocumentMoniker": "Presentation\\Presentation.csproj",
@@ -547,12 +536,11 @@
               "RelativeToolTip": "Presentation\\Presentation.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-01T09:21:40.709Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:21:40.709Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "UserController.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presentation\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "Presentation\\Controllers\\UserController.cs",
@@ -560,12 +548,11 @@
               "RelativeToolTip": "Presentation\\Controllers\\UserController.cs",
               "ViewState": "AgIAAEwAAAAAAAAAAAAcwFUAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T09:21:14.65Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T09:21:14.65Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Presestance\\Data\\ApplicationDbContext.cs",
@@ -577,7 +564,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ServiceContainer.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\DependancyInjection\\ServiceContainer.cs",
               "RelativeDocumentMoniker": "Presestance\\DependancyInjection\\ServiceContainer.cs",
@@ -585,8 +572,7 @@
               "RelativeToolTip": "Presestance\\DependancyInjection\\ServiceContainer.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T07:33:32.307Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-01T07:33:32.307Z"
             }
           ]
         }
