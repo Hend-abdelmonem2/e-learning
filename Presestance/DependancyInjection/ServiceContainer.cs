@@ -8,7 +8,11 @@ using Domain.Entities.User;
 using Infrastructure.EmailServices;
 using MediatR;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.RateLimiting;
+using Microsoft.AspNetCore.ResponseCompression;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -16,6 +20,7 @@ using Microsoft.IdentityModel.Tokens;
 using Persistence.Data;
 using Persistence.Reposatories.User;
 using System.Text;
+using System.Threading.RateLimiting;
 
 namespace Persistence.DependancyInjection
 {
@@ -70,21 +75,78 @@ namespace Persistence.DependancyInjection
 			services.AddMediatR(cfg =>
 			  cfg.RegisterServicesFromAssembly(typeof(UserAppService).Assembly));
 
-			services.AddTransient(
-			 typeof(IPipelineBehavior<,>),
-			  typeof(LoggingPiplineBehavior<,>));
-
+	
 			services.AddTransient(
 				typeof(IPipelineBehavior<,>),
 				typeof(CachingBehavior<,>));
+
+			services.AddTransient
+				(typeof(IPipelineBehavior<,>),
+				typeof(ValidationBehavior<,>));
+
+			services.AddTransient(typeof(IPipelineBehavior<,>),
+				typeof(LoggingBehavior<,>));
+
+			services.AddTransient(typeof(IPipelineBehavior<,>),
+				typeof(PerformanceBehavior<,>));
+
+			services.AddTransient(typeof(IPipelineBehavior<,>), 
+				typeof(RetryBehavior<,>));
+
 
 			services.AddScoped<IOtpService, OtpService>();
 
 			services.AddScoped<IUserAppService, UserAppService>();
 			services.AddScoped<IUserReposatory, UserReposatory>();
 
-	
+			// Add Response Compression
+			services.AddResponseCompression(options =>
+			{
+				options.EnableForHttps = true; 
+				options.Providers.Add<GzipCompressionProvider>(); 
+																
+				options.MimeTypes = ResponseCompressionDefaults.MimeTypes.Concat(new[]
+				{
+		          "application/json"
+	         });
+			});
 
+			// Configure Gzip Compression
+			services.Configure<GzipCompressionProviderOptions>(options =>
+			{
+				options.Level = System.IO.Compression.CompressionLevel.Optimal; 
+			});
+
+
+			//services.AddRateLimiter(options =>
+			//{
+			//	options.AddFixedWindowLimiter(policyName: "fixed", limiterOptions =>
+			//	{
+			//		limiterOptions.PermitLimit = 5; 
+			//		limiterOptions.Window = TimeSpan.FromSeconds(10); 
+			//		limiterOptions.QueueProcessingOrder = QueueProcessingOrder.OldestFirst;
+			//		limiterOptions.QueueLimit = 0; 
+			//	});
+			//});
+
+
+			// Configure Rate Limiting
+			services.AddRateLimiter(options =>
+			{
+				options.GlobalLimiter = PartitionedRateLimiter.Create<HttpContext, string>(context =>
+		       RateLimitPartition.GetFixedWindowLimiter(
+			    partitionKey: context.Connection.RemoteIpAddress?.ToString() ?? "unknown",
+			factory: _ => new FixedWindowRateLimiterOptions
+			{
+				PermitLimit = 100,
+				Window = TimeSpan.FromMinutes(1),
+				QueueProcessingOrder = QueueProcessingOrder.OldestFirst,
+				QueueLimit = 10
+			}));
+
+			});
+
+	
 
 			return services;
 		}

@@ -111,3 +111,8 @@ D:\my projects\EduMultiTenant\Services.Worker\obj\Debug\net9.0\Services.Worker.g
 D:\my projects\EduMultiTenant\Services.Worker\obj\Debug\net9.0\ref\Services.Worker.dll
 D:\my projects\EduMultiTenant\Services.Worker\obj\Debug\net9.0\Services.Worker.MvcApplicationPartsAssemblyInfo.cs
 D:\my projects\EduMultiTenant\Services.Worker\bin\Debug\net9.0\Serilog.dll
+D:\my projects\EduMultiTenant\Services.Worker\bin\Debug\net9.0\FluentValidation.dll
+D:\my projects\EduMultiTenant\Services.Worker\bin\Debug\net9.0\FluentValidation.DependencyInjectionExtensions.dll
+D:\my projects\EduMultiTenant\Services.Worker\bin\Debug\net9.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+D:\my projects\EduMultiTenant\Services.Worker\bin\Debug\net9.0\Polly.dll
+D:\my projects\EduMultiTenant\Services.Worker\bin\Debug\net9.0\Polly.Core.dll

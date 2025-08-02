@@ -1,6 +1,7 @@
 
 using Infrastructure.DependancyInjection;
 using Infrastructure.ExecutionContext;
+using Infrastructure.Middlewares;
 using Persistence.DependancyInjection;
 using Serilog;
 
@@ -38,6 +39,8 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
+app.UseMiddleware<ExceptionHandlingMiddleware>();
+
 
 if (app.Environment.IsDevelopment())
 {
@@ -46,6 +49,10 @@ if (app.Environment.IsDevelopment())
 	app.UseSwaggerUI();
 }
 
+app.UseResponseCompression();
+app.UseRateLimiter();
+app.UseMiddleware<RequestTimingMiddleware>();
+app.UseMiddleware<IpBlacklistMiddleware>();
 
 
 app.UseCors("AllowAngularDev");
