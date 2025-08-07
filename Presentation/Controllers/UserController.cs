@@ -51,7 +51,7 @@ namespace Presentation.Controllers
 			return result.GetSuccessOrValidationProblem(this);
 		}
 		[HttpPost("RefreshToken")]
-		//[Authorize]
+		[Authorize]
 		public async Task<IActionResult> RefreshToken([FromBody] string refreshToken, CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.RefreshToken(refreshToken, cancellationToken);

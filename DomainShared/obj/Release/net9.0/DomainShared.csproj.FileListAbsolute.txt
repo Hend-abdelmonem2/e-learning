@@ -1,0 +1,12 @@
+D:\my projects\EduMultiTenant\DomainShared\bin\Release\net9.0\DomainShared.deps.json
+D:\my projects\EduMultiTenant\DomainShared\bin\Release\net9.0\DomainShared.dll
+D:\my projects\EduMultiTenant\DomainShared\bin\Release\net9.0\DomainShared.pdb
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\DomainShared.GeneratedMSBuildEditorConfig.editorconfig
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\DomainShared.AssemblyInfoInputs.cache
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\DomainShared.AssemblyInfo.cs
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\DomainShared.csproj.CoreCompileInputs.cache
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\DomainShared.sourcelink.json
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\DomainShared.dll
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\refint\DomainShared.dll
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\DomainShared.pdb
+D:\my projects\EduMultiTenant\DomainShared\obj\Release\net9.0\ref\DomainShared.dll
