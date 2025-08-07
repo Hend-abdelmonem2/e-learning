@@ -23,57 +23,23 @@ namespace Persistence.Reposatories.User
 	{
 		private readonly ITokenService tokenService;
 		private readonly UserManager<AppUser> userManager;
-		private readonly SignInManager<AppUser> signInManager;
+		private readonly SignInManager<AppUser> _signInManager;
+		private readonly RoleManager<IdentityRole<Guid>> roleManager;
 		private readonly ApplicationDbContext dbContext;
 		private readonly IOtpService otpService;
 		private readonly IExecutionContextAccessor executionContextAccessor;
 
-		public UserReposatory(ITokenService tokenService, UserManager<AppUser> userManager = null, ApplicationDbContext dbContext = null, IOtpService otpService = null, IExecutionContextAccessor executionContextAccessor = null, SignInManager<AppUser> signInManager = null)
+		public UserReposatory(ITokenService tokenService, UserManager<AppUser> userManager, ApplicationDbContext dbContext, IOtpService otpService, 
+			IExecutionContextAccessor executionContextAccessor ,
+			SignInManager<AppUser> signInManager , RoleManager<IdentityRole<Guid>> roleManager)
 		{
 			this.tokenService = tokenService;
 			this.userManager = userManager;
 			this.dbContext = dbContext;
 			this.otpService = otpService;
 			this.executionContextAccessor = executionContextAccessor;
-			this.signInManager = signInManager;
-		}
-
-
-
-		public async Task<Result<IEnumerable<UserPermissionDto>>> GetUserPermissions(Guid userId)
-		{
-			if (userId == Guid.Empty)
-				return Result.Fail("Invalid user ID");
-
-			var user = await userManager.FindByIdAsync(userId.ToString());
-			if (user == null)
-				return Result.Fail("User not found");
-
-			var roles = await userManager.GetRolesAsync(user);
-			if (roles == null || !roles.Any())
-				return Result.Fail("User has no roles");
-
-			var permissions = new List<UserPermissionDto>();
-
-			foreach (var roleName in roles)
-			{
-				// Get role entity by name
-				var roleEntity = await dbContext.Roles
-					.SingleOrDefaultAsync(r => r.Name == roleName);
-
-				if (roleEntity != null)
-				{
-					// Get permissions related to that role
-					var rolePermissions = await dbContext.RolePermissions
-						.Where(rp => rp.RoleCode == roleEntity.Id)
-						.Select(rp => new UserPermissionDto(rp.PermissionCode))
-						.ToListAsync();
-
-					permissions.AddRange(rolePermissions);
-				}
-			}
-
-			return Result.Ok(permissions.Distinct());
+			this._signInManager = signInManager;
+			this.roleManager = roleManager;
 		}
 
 
@@ -322,22 +288,50 @@ namespace Persistence.Reposatories.User
 			if (user == null)
 				return Result.Fail("User is not found");
 
-	
-			await signInManager.SignOutAsync();
-
-
+			// Remove refresh tokens
 			var refreshTokens = await dbContext.RefreshTokens
 				.Where(rt => rt.UserId == user.Id)
 				.ToListAsync();
 
-			if (refreshTokens.Count > 0)
+			if (refreshTokens.Any())
 			{
 				dbContext.RefreshTokens.RemoveRange(refreshTokens);
 				await dbContext.SaveChangesAsync();
 			}
 
+			// Delete the user account
+			var result = await userManager.DeleteAsync(user);
+			if (!result.Succeeded)
+				return Result.Fail("Failed to delete user");
+
 			return Result.Ok();
 		}
 
+
+		public async Task<Result> AddRoleToUser(AddRoleToUserRequest request)
+		{
+			if (request is null || string.IsNullOrEmpty(request.Email) || string.IsNullOrEmpty(request.Role.ToString()))
+			{
+				return Result.Fail("Invalid Add Role to User request");
+			}
+			var email = request.Email;
+			var role = request.Role;
+			var user = await userManager.FindByEmailAsync(email);
+			if (user == null)
+			{
+				return Result.Fail("User not found");
+			}
+			if (!await roleManager.RoleExistsAsync(role.ToString()))
+			{
+				return Result.Fail($"Role '{role}' does not exist");
+			}
+			var result = await userManager.AddToRoleAsync(user, role.ToString());
+			if (!result.Succeeded)
+			{
+				var errors = result.Errors.Select(e => e.Description).ToList();
+				return Result.Fail(new Error("Add Role to User failed").CausedBy(string.Join(", ", errors)));
+			}
+			return Result.Ok();
+		}
 	}
 }

@@ -4,22 +4,23 @@ using Microsoft.Extensions.Logging;
 
 namespace Infrastructure.Middlewares
 {
-	public class IpBlacklistMiddleware
+	public class IpBlacklistMiddleware : IMiddleware
 	{
-		private readonly RequestDelegate _next;
+
 		private readonly ILogger<IpBlacklistMiddleware> _logger;
 		private readonly HashSet<string> _blacklistedIps;
 
-		public IpBlacklistMiddleware(RequestDelegate next, IConfiguration config, ILogger<IpBlacklistMiddleware> logger)
+		public IpBlacklistMiddleware(IConfiguration config, ILogger<IpBlacklistMiddleware> logger)
 		{
-			_next = next;
+		
 			_logger = logger;
 
 			_blacklistedIps = config.GetSection("IpBlacklist").Get<string[]>()?.ToHashSet()
 				?? new HashSet<string>();
 		}
 
-		public async Task InvokeAsync(HttpContext context)
+
+		public async Task InvokeAsync(HttpContext context, RequestDelegate next)
 		{
 			var remoteIp = context.Connection.RemoteIpAddress?.ToString();
 
@@ -33,7 +34,7 @@ namespace Infrastructure.Middlewares
 				return;
 			}
 
-			await _next(context);
+			await next(context);
 		}
 	}
 

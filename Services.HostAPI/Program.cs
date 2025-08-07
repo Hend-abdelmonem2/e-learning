@@ -1,4 +1,3 @@
-
 using Infrastructure.DependancyInjection;
 using Infrastructure.ExecutionContext;
 using Infrastructure.Middlewares;
@@ -7,41 +6,48 @@ using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
-
+// Register Services
 builder.Services.AddHttpContextAccessor();
 
-// Serilog logging
+// Logging with Serilog
 builder.Host.UseSerilog((context, configuration) =>
 	configuration.ReadFrom.Configuration(context.Configuration));
 
-
-
-
 // Controllers + Swagger + OpenAPI
-builder.Services.AddControllers();
-builder.Services.AddSwaggerGen();
-builder.Services.AddOpenApi();
+if(builder.Environment.IsDevelopment())
+{
+	builder.Services.AddControllers();
+	builder.Services.AddSwaggerGen();
+	builder.Services.AddOpenApi();
+}
 
-// DI for Persistence + Infrastructure
-builder.Services.AddPersistenceServices(builder.Configuration)
-				.AddInfrastructure();
 
 
+// CORS
 builder.Services.AddCors(options =>
 {
 	options.AddPolicy("AllowAngularDev", policy =>
 	{
 		policy.AllowAnyOrigin()
-		.AllowAnyHeader()
-		.AllowAnyMethod();
+			  .AllowAnyHeader()
+			  .AllowAnyMethod();
 	});
 });
 
+// Persistence & Infrastructure
+builder.Services.AddPersistenceServices(builder.Configuration)
+				.AddInfrastructure();
+
+// Compression & Rate Limiting
+builder.Services.AddResponseCompression();
+
 var app = builder.Build();
 
+
+// ?? Global exception handler should be one of the first
 app.UseMiddleware<ExceptionHandlingMiddleware>();
 
-
+// Swagger and OpenAPI (only in development)
 if (app.Environment.IsDevelopment())
 {
 	app.MapOpenApi();
@@ -49,22 +55,35 @@ if (app.Environment.IsDevelopment())
 	app.UseSwaggerUI();
 }
 
+// ?? Response compression
 app.UseResponseCompression();
-app.UseRateLimiter();
-app.UseMiddleware<RequestTimingMiddleware>();
+
+// ?? Serve static assets (optional if needed)
+app.MapStaticAssets();
+
+// ?? IP blocking middleware (early)
 app.UseMiddleware<IpBlacklistMiddleware>();
 
+// ?? Rate limiting (after blocking, before processing)
+app.UseRateLimiter();
 
+// ?? Request timing (for logging execution time)
+app.UseMiddleware<RequestTimingMiddleware>();
+
+// ?? CORS (before controllers)
 app.UseCors("AllowAngularDev");
 
-
+// ?? HTTPS redirection
 app.UseHttpsRedirection();
 
+// ?? Correlation ID middleware (set headers for tracing)
 app.UseMiddleware<CorrelationMiddleware>();
 
+// ?? Auth middlewares
 app.UseAuthentication();
 app.UseAuthorization();
 
+// ?? Map endpoints/controllers
 app.MapControllers();
 
 app.Run();

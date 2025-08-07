@@ -1,16 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\my projects\\EduMultiTenant\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\behavoirs\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\behavoirs\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -18,7 +9,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": -1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -35,32 +26,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CachingBehavior.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\Behavoirs\\CachingBehavior.cs",
-              "RelativeDocumentMoniker": "Application\\Behavoirs\\CachingBehavior.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\Behavoirs\\CachingBehavior.cs",
-              "RelativeToolTip": "Application\\Behavoirs\\CachingBehavior.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-02T19:43:12.514Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ServiceContainer.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "RelativeDocumentMoniker": "Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "RelativeToolTip": "Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAAAIQAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-01T07:33:32.307Z",
-              "EditorCaption": ""
             }
           ]
         }

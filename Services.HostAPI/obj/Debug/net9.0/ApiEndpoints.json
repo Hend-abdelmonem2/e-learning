@@ -1,6 +1,22 @@
 [
   {
     "ContainingType": "Presentation.Controllers.UserController",
+    "Method": "AddRoleToUser",
+    "RelativePath": "api/User/Add-Role-To-User",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Contract.User.Request.AddRoleToUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Presentation.Controllers.UserController",
     "Method": "ChangePassword",
     "RelativePath": "api/User/Change-Password",
     "HttpMethod": "POST",

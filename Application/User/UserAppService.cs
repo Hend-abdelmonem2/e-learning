@@ -3,6 +3,7 @@ using Application.User.Commands;
 using Application.User.Queries;
 using Contract.User.Request;
 using Contract.User.Response;
+using DomainShared.Enums;
 using FluentResults;
 using MediatR;
 using Microsoft.Extensions.Logging;
@@ -19,6 +20,31 @@ namespace Application.User
 		{
 			_logger = logger;
 			this.sender = sender;
+		}
+
+		public async Task<Result> AddRoleToUser(AddRoleToUserRequest request)
+		{
+			if (request == null)
+			{
+				_logger.LogError("UserAppService: AddRoleToUser called with null request");
+				return Result.Fail("Invalid request");
+			}
+			var Email = request.Email;
+			var role = request.Role;
+			if (string.IsNullOrEmpty(Email) || role == null)
+			{
+				_logger.LogError("UserAppService: AddRoleToUser called with invalid parameters. Email: {Email}, Role: {Role}", Email, role);
+				return Result.Fail("Email or role cannot be null or empty");
+			}
+			_logger.LogInformation("UserAppService: AddRoleToUser called for Email: {Email} with role: {Role}", Email, role);
+			var result = await sender.Send(new AddRoleToUserCommand(Email, role));
+			if (result.IsFailed)
+			{
+				_logger.LogError("UserAppService: AddRoleToUser failed with errors: {@Errors}", result.Errors);
+				return Result.Fail(result.Errors);
+			}
+			_logger.LogInformation("UserAppService: AddRoleToUser completed successfully for Email: {Email} with role: {Role}", Email, role);
+			return Result.Ok();
 		}
 
 		public async Task<Result> ChangePassword(ChangePasswordRequest request, CancellationToken cancellationToken)
@@ -47,18 +73,6 @@ namespace Application.User
 			return Result.Ok();
 		}
 
-		public async Task<Result<IEnumerable<UserPermissionDto>>> GetUserPermissions(Guid UserId, CancellationToken cancellationToken)
-		{
-			_logger.LogInformation("UserAppService: GetUserPermissions called for UserId: {UserId}", UserId);
-			var result=await sender.Send(new GetUserPermissionsQuery(UserId));
-			if (result.IsFailed)
-			{
-				_logger.LogError("UserAppService: GetUserPermissions failed with errors: {@Errors}", result.Errors);
-				return Result.Fail(result.Errors);
-			}
-			_logger.LogInformation("UserAppService: GetUserPermissions completed successfully for UserId: {UserId}", UserId);
-			return Result.Ok(result.Value);
-		}
 
 		public async Task<Result<TokensDto>> Login(LoginRequest request, CancellationToken cancellationToken)
 		{

@@ -6,24 +6,24 @@ using System.Text.Json;
 
 namespace Infrastructure.Middlewares
 {
-	public class ExceptionHandlingMiddleware
+	public class ExceptionHandlingMiddleware: IMiddleware
 	{
-		private readonly RequestDelegate _next;
+
 		private readonly ILogger<ExceptionHandlingMiddleware> _logger;
 		private readonly IHostEnvironment _env;
 
-		public ExceptionHandlingMiddleware(RequestDelegate next, ILogger<ExceptionHandlingMiddleware> logger, IHostEnvironment env)
+		public ExceptionHandlingMiddleware( ILogger<ExceptionHandlingMiddleware> logger, IHostEnvironment env)
 		{
-			_next = next;
+
 			_logger = logger;
 			_env = env;
 		}
 
-		public async Task InvokeAsync(HttpContext context)
+		public async Task InvokeAsync(HttpContext context, RequestDelegate next)
 		{
 			try
 			{
-				await _next(context); 
+				await next(context);
 			}
 			catch (Exception ex)
 			{

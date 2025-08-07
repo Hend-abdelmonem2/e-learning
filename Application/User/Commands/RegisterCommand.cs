@@ -27,3 +27,4 @@ namespace Application.User.Commands
 		public string Password { get; set; } = string.Empty;
 	}
 }
+

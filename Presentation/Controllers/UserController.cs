@@ -2,7 +2,7 @@
 using Application.User.Abstraction;
 using Contract.User.Request;
 using Domain;
-using Infrastructure.Configurations.Authorization;
+using DomainShared.Enums;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
@@ -23,8 +23,11 @@ namespace Presentation.Controllers
 			_userAppService = userAppService;
 			_otpService = otpService;
 		}
+
+
+
+
 		[HttpPost("Login")]
-		[NoPermissionRequiredAttribute]
 
 		public async Task<IActionResult> Login([FromBody] LoginRequest request, CancellationToken cancellationToken)
 		{
@@ -37,7 +40,6 @@ namespace Presentation.Controllers
 
 		}
 		[HttpPost("Register")]
-		[NoPermissionRequiredAttribute]
 
 		public async Task<IActionResult> Register([FromBody] RegisterRequest request, CancellationToken cancellationToken)
 		{
@@ -49,7 +51,7 @@ namespace Presentation.Controllers
 			return result.GetSuccessOrValidationProblem(this);
 		}
 		[HttpPost("RefreshToken")]
-		[Authorize]
+		//[Authorize]
 		public async Task<IActionResult> RefreshToken([FromBody] string refreshToken, CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.RefreshToken(refreshToken, cancellationToken);
@@ -90,6 +92,7 @@ namespace Presentation.Controllers
 		}
 
 		[HttpPost("Change-Password")]
+		[Authorize]
 
 		public async Task<IActionResult> ChangePassword([FromBody]ChangePasswordRequest request,CancellationToken cancellationToken)
 		{
@@ -114,6 +117,7 @@ namespace Presentation.Controllers
 		}
 
 		[HttpPost("Logout")]
+		[Authorize]
 
 		public async Task<IActionResult> Logout(CancellationToken cancellationToken)
 		{
@@ -124,6 +128,18 @@ namespace Presentation.Controllers
 			}
 			return result.GetSuccessOrValidationProblem(this);
 
+		}
+
+		[Authorize(Roles = nameof(UserRoles.SuperAdmin))]
+		[HttpPost("Add-Role-To-User")]
+		public async Task<IActionResult> AddRoleToUser([FromBody] AddRoleToUserRequest request,CancellationToken cancellationToken)
+		{
+			var result = await _userAppService.AddRoleToUser(request);
+			if (result.HasError<NotFoundError>())
+			{
+				return NotFound();
+			}
+			return result.GetSuccessOrValidationProblem(this);
 		}
 
 

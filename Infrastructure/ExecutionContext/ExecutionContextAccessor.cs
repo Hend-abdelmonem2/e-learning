@@ -1,5 +1,6 @@
 ﻿using Application.common;
 using Microsoft.AspNetCore.Http;
+using System.Security.Claims;
 
 
 namespace Infrastructure.ExecutionContext
@@ -21,13 +22,13 @@ namespace Infrastructure.ExecutionContext
 					HttpContext.
 					User.
 					Claims.
-					SingleOrDefault(x=>x.Type=="sub")?.Value!=null)
+					SingleOrDefault(x=>x.Type== ClaimTypes.NameIdentifier)?.Value!=null)
 				{
 					return Guid.Parse(httpContextAccessor
 						.HttpContext.
 						User.
 						Claims.
-						SingleOrDefault(x => x.Type == "sub").Value);
+						SingleOrDefault(x => x.Type == ClaimTypes.NameIdentifier).Value);
 				}
 				throw new ApplicationException("User context is not available");
 			}

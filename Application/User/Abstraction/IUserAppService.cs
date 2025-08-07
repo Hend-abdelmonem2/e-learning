@@ -1,5 +1,6 @@
 ﻿using Contract.User.Request;
 using Contract.User.Response;
+using DomainShared.Enums;
 using FluentResults;
 namespace Application.User.Abstraction
 {
@@ -7,7 +8,6 @@ namespace Application.User.Abstraction
 	{
 		Task<Result> Register(RegisterRequest request,CancellationToken cancellationToken);
 		Task<Result<TokensDto>> Login(LoginRequest request, CancellationToken cancellationToken);
-		Task<Result<IEnumerable<UserPermissionDto>>> GetUserPermissions(Guid UserId,CancellationToken cancellationToken);
 		Task<Result<TokensDto>> RefreshToken(string refreshToken,CancellationToken cancellationToken);
 
 		Task<Result<OTPResponse>> SendOTP(string Email, CancellationToken cancellationToken);
@@ -18,6 +18,9 @@ namespace Application.User.Abstraction
 
 		Task<Result> ConfirmEmail(ConfirmEmailRequest request, CancellationToken cancellationToken);
 		Task<Result> Logout(CancellationToken cancellationToken);
+
+		Task<Result> AddRoleToUser(AddRoleToUserRequest request);
+
 
 	}
 }
