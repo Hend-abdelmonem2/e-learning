@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\my projects\\EduMultiTenant\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -26,6 +35,32 @@
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Services.HostAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T15:58:51.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Program.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Program.cs",
+              "RelativeToolTip": "Services.HostAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:58:35.221Z",
+              "EditorCaption": ""
             }
           ]
         }

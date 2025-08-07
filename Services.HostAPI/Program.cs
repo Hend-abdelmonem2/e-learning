@@ -6,6 +6,12 @@ using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddHttpsRedirection(options =>
+{
+	options.RedirectStatusCode = StatusCodes.Status308PermanentRedirect;
+	options.HttpsPort = 7067;
+});
+
 // Register Services
 builder.Services.AddHttpContextAccessor();
 
@@ -44,8 +50,17 @@ builder.Services.AddResponseCompression();
 var app = builder.Build();
 
 
+app.UseHttpsRedirection();
+
 // ?? Global exception handler should be one of the first
 app.UseMiddleware<ExceptionHandlingMiddleware>();
+
+
+if (!app.Environment.IsDevelopment())
+{
+	app.UseHsts(); //  Production only
+}
+
 
 // Swagger and OpenAPI (only in development)
 if (app.Environment.IsDevelopment())
