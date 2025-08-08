@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "zwJkz0sC/hQ=",
+  "dgSpecHash": "ZQVuiEguVT0=",
   "success": true,
   "projectFilePath": "D:\\my projects\\EduMultiTenant\\Presestance\\Persistence.csproj",
   "expectedPackageFiles": [
@@ -125,7 +125,8 @@
       "filePath": "D:\\my projects\\EduMultiTenant\\Presestance\\Persistence.csproj",
       "libraryId": "MediatR",
       "targetGraphs": [
-        "net9.0"
+        "net9.0",
+        "net9.0/win-x86"
       ]
     }
   ]

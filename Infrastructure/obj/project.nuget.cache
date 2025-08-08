@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "5YNXMBcAc9Y=",
+  "dgSpecHash": "+Q0ydD1uREc=",
   "success": true,
   "projectFilePath": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Infrastructure.csproj",
   "expectedPackageFiles": [
@@ -96,7 +96,8 @@
       "filePath": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Infrastructure.csproj",
       "libraryId": "MediatR",
       "targetGraphs": [
-        "net9.0"
+        "net9.0",
+        "net9.0/win-x86"
       ]
     }
   ]

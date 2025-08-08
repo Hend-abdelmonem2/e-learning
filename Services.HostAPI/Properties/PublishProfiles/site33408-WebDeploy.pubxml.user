@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA0tVBr/SuSk6IVdv71cgAHgAAAAACAAAAAAAQZgAAAAEAACAAAAAbi72AagTZPwFFstn7Ysh3lMMn4UZtlcdcw/Av0Lq6GQAAAAAOgAAAAAIAACAAAADSwr7uG7CocPtyZ64EVinR7ewvmMn+ny2bunt1C3376iAAAACvCingdeARjgnYFWyyxI2G6XGtLGGAJn1LsgyzqbDIeUAAAADY9kFCFyF4gSYv+nt6sgbVpb5e+lCAL/CevItwJkgyNtz71eCO0kZxCUmMQE1xHC2Ddy9ZqFcPwW7Yz5EhAUkC</EncryptedPassword>
+    <History>True|2025-08-08T11:01:23.5651315Z||;True|2025-08-08T12:37:34.0029270+03:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="Constr">
+      <Value>Server=db25023.Public.databaseasp.net%3b Database=db25023%3b User Id=db25023%3b Password=Db5#9=wS%25yK4%3b Encrypt=False%3b MultipleActiveResultSets=True%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

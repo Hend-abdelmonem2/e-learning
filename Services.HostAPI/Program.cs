@@ -6,10 +6,21 @@ using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.WebHost.ConfigureKestrel(options =>
+{
+	options.ListenAnyIP(443, listenOptions =>
+	{
+		listenOptions.UseHttps();
+	});
+});
+
+
+
 builder.Services.AddHttpsRedirection(options =>
 {
 	options.RedirectStatusCode = StatusCodes.Status308PermanentRedirect;
-	options.HttpsPort = 7067;
+	options.HttpsPort = 443; 
+
 });
 
 // Register Services
@@ -20,7 +31,7 @@ builder.Host.UseSerilog((context, configuration) =>
 	configuration.ReadFrom.Configuration(context.Configuration));
 
 // Controllers + Swagger + OpenAPI
-if(builder.Environment.IsDevelopment())
+if (builder.Environment.IsDevelopment())
 {
 	builder.Services.AddControllers();
 	builder.Services.AddSwaggerGen();
