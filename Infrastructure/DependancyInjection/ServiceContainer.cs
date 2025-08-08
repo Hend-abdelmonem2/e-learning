@@ -21,7 +21,6 @@ namespace Infrastructure.DependancyInjection
 
 			services.AddScoped<RequestTimingMiddleware>();
 
-			services.AddSingleton<IpBlacklistMiddleware>();
 
 			services.AddTransient<ExceptionHandlingMiddleware>();
 
@@ -35,7 +34,10 @@ namespace Infrastructure.DependancyInjection
 
 			// Register Email sender and OTP service
 			services.AddScoped<IEmailSender, EmailSenderService>();
-		
+
+			services.AddScoped<IpBlacklistMiddleware>();
+			services.AddScoped<SuspiciousActivityMiddleware>();
+
 
 			return services;
 		}

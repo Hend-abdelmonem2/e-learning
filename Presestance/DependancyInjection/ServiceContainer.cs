@@ -5,6 +5,7 @@ using Application.User;
 using Application.User.Abstraction;
 using Application.User.Reposatories;
 using Domain.Entities.User;
+using Infrastructure.Blacklist;
 using Infrastructure.EmailServices;
 using MediatR;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -156,6 +157,8 @@ namespace Persistence.DependancyInjection
 			}));
 
 			});
+
+			services.AddScoped<IIpBlacklistService, IpBlacklistService>();
 
 
 

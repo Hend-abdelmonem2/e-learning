@@ -12,4 +12,5 @@ namespace Domain.Entities.User
 		public ICollection<EmailVerification> EmailVerifications { get; set; } = new List<EmailVerification>();
 		public ICollection<RefreshToken> RefreshTokens { get; set; } = new List<RefreshToken>();
 	}
+
 }

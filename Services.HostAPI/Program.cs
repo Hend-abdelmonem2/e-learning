@@ -1,3 +1,5 @@
+using Application.common;
+using Infrastructure.Blacklist;
 using Infrastructure.DependancyInjection;
 using Infrastructure.ExecutionContext;
 using Infrastructure.Middlewares;
@@ -8,7 +10,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.WebHost.ConfigureKestrel(options =>
 {
-	options.ListenAnyIP(443, listenOptions =>
+	options.ListenAnyIP(7067, listenOptions =>
 	{
 		listenOptions.UseHttps();
 	});
@@ -19,7 +21,7 @@ builder.WebHost.ConfigureKestrel(options =>
 builder.Services.AddHttpsRedirection(options =>
 {
 	options.RedirectStatusCode = StatusCodes.Status308PermanentRedirect;
-	options.HttpsPort = 443; 
+	options.HttpsPort = 7067;//443
 
 });
 
@@ -50,6 +52,10 @@ builder.Services.AddCors(options =>
 			  .AllowAnyMethod();
 	});
 });
+
+
+
+
 
 // Persistence & Infrastructure
 builder.Services.AddPersistenceServices(builder.Configuration)
@@ -88,6 +94,8 @@ app.UseResponseCompression();
 app.MapStaticAssets();
 
 // ?? IP blocking middleware (early)
+
+app.UseMiddleware<SuspiciousActivityMiddleware>();
 app.UseMiddleware<IpBlacklistMiddleware>();
 
 // ?? Rate limiting (after blocking, before processing)
