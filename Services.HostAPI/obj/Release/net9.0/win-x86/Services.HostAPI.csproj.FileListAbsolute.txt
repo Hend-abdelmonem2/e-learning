@@ -205,3 +205,5 @@ D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\refint
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\Services.HostAPI.pdb
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\Services.HostAPI.genruntimeconfig.cache
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\ref\Services.HostAPI.dll
+D:\my projects\EduMultiTenant\Services.HostAPI\bin\Release\net9.0\win-x86\NWebsec.AspNetCore.Core.dll
+D:\my projects\EduMultiTenant\Services.HostAPI\bin\Release\net9.0\win-x86\NWebsec.AspNetCore.Middleware.dll

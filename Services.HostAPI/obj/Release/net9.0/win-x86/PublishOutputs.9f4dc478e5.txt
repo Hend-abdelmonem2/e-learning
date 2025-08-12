@@ -53,6 +53,8 @@ D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Microsoft.Win32.SystemEvents.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\MimeKit.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Newtonsoft.Json.dll
+D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\NWebsec.AspNetCore.Core.dll
+D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\NWebsec.AspNetCore.Middleware.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\OpenTelemetry.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\OpenTelemetry.Api.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\OpenTelemetry.Api.ProviderBuilderExtensions.dll

@@ -8,7 +8,7 @@ namespace Application.User.Abstraction
 	{
 		Task<Result> Register(RegisterRequest request,CancellationToken cancellationToken);
 		Task<Result<TokensDto>> Login(LoginRequest request, CancellationToken cancellationToken);
-		Task<Result<TokensDto>> RefreshToken(string refreshToken,CancellationToken cancellationToken);
+		Task<Result<TokensDto>> RefreshToken(RefreshTokenRequest refreshToken,CancellationToken cancellationToken);
 
 		Task<Result<OTPResponse>> SendOTP(string Email, CancellationToken cancellationToken);
 

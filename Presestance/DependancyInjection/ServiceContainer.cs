@@ -66,7 +66,7 @@ namespace Persistence.DependancyInjection
 				options.SignIn.RequireConfirmedPhoneNumber = false;
 				options.SignIn.RequireConfirmedAccount = true;
 
-
+				// protected from brute force attacks
 				options.Lockout.MaxFailedAccessAttempts = 5;
 				options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(15);
 				options.Lockout.AllowedForNewUsers = true;

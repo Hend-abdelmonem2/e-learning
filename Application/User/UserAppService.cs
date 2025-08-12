@@ -101,10 +101,10 @@ namespace Application.User
 			return Result.Ok();
 		}
 
-		public async Task<Result<TokensDto>> RefreshToken(string refreshToken, CancellationToken cancellationToken)
+		public async Task<Result<TokensDto>> RefreshToken(RefreshTokenRequest refreshToken, CancellationToken cancellationToken)
 		{
 			_logger.LogInformation("UserAppService: RefreshToken called with refreshToken: {RefreshToken}", refreshToken);
-			var result = await sender.Send(new RefreshTokenCommand(refreshToken));
+			var result = await sender.Send(new RefreshTokenCommand(refreshToken.RefreshToken));
 			if (result.IsFailed)
 			{
 				_logger.LogError("UserAppService: RefreshToken failed with errors: {@Errors}", result.Errors);

@@ -3,6 +3,166 @@
   "WorkspaceRootPath": "D:\\my projects\\EduMultiTenant\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\addroletouserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\addroletouserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\contract.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\contract.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\changepasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\changepasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\entities\\user\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\entities\\user\\emailverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\emailverification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\entities\\user\\blacklistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\blacklistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\addroletousercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\addroletousercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\changepasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\changepasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\confirmemailcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\confirmemailcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\logincommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\logincommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\refreshtokencommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\refreshtokencommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\registercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\registercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\resetpasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\resetpasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\validators\\sendotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\sendotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\confirmemailrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\confirmemailrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\otprequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\otprequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\refreshtokenrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\refreshtokenrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\validations\\resetpasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\resetpasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|d:\\my projects\\edumultitenant\\presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\entities\\user\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\addroletouserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\addroletouserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\confirmemailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\confirmemailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\otprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\otprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\resetpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\resetpasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\my projects\\edumultitenant\\contract\\user\\requests\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\userappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\userappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\abstraction\\iuserappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\abstraction\\iuserappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\reposatories\\user\\userreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\reposatories\\user\\userreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\services.hostapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\services.hostapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\middlewares\\ipblacklistmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\middlewares\\ipblacklistmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\middlewares\\suspiciousactivitymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\middlewares\\suspiciousactivitymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,20 +171,60 @@
       "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\reposatories\\securityservices\\ipblacklistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\middlewares\\ipblacklistmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\middlewares\\ipblacklistmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\common\\iipblacklistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\common\\iipblacklistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|d:\\my projects\\edumultitenant\\domainshared\\domainshared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|solutionrelative:domainshared\\domainshared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01EBF366-F48B-4A20-8CE1-46ACEA8749E0}|Background\\Background.csproj|d:\\my projects\\edumultitenant\\background\\background.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{01EBF366-F48B-4A20-8CE1-46ACEA8749E0}|Background\\Background.csproj|solutionrelative:background\\background.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\reposatories\\iuserreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\reposatories\\iuserreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\user\\queries\\getuserpermissionsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\queries\\getuserpermissionsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\common\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\common\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\middlewares\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|d:\\my projects\\edumultitenant\\presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\middlewares\\requesttimingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,10 +233,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\executioncontext\\correlationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\executioncontext\\correlationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\behavoirs\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -51,20 +247,8 @@
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\behavoirs\\performancebehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\reposatories\\user\\userreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\reposatories\\user\\userreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\executioncontext\\executioncontextaccessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\executioncontext\\executioncontextaccessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\my projects\\EduMultiTenant\\Presestance\\Migrations\\20250808191323_addblacklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Presestance\\Migrations\\20250808191323_addblacklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\my projects\\edumultitenant\\infrastructure\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -73,22 +257,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\entityconfigurations\\blacklistconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\entityconfigurations\\blacklistconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\common\\iipblacklistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\common\\iipblacklistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\common\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\entities\\user\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\common\\email\\iemailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -103,20 +271,8 @@
       "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\entityconfigurations\\emailverificationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\my projects\\edumultitenant\\domain\\entities\\user\\blacklistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\blacklistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\my projects\\edumultitenant\\application\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\common\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\my projects\\edumultitenant\\services.hostapi\\properties\\publishprofiles\\site33347-webdeploy.pubxml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -125,6 +281,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\migrations\\20250808093126_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\migrations\\20250808093126_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\my projects\\edumultitenant\\presestance\\migrations\\20250808191323_addblacklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\migrations\\20250808191323_addblacklist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -134,7 +294,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -154,15 +314,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SuspiciousActivityMiddleware.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
-              "RelativeToolTip": "Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAowF0AAAAEAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\RefreshToken.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\RefreshToken.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\RefreshToken.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T18:53:08.761Z",
+              "WhenOpened": "2025-08-12T07:22:54.393Z",
               "EditorCaption": ""
             },
             {
@@ -173,7 +333,7 @@
               "RelativeDocumentMoniker": "Services.HostAPI\\Program.cs",
               "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Program.cs",
               "RelativeToolTip": "Services.HostAPI\\Program.cs",
-              "ViewState": "AgIAAGEAAAAAAAAAAAAUwHQAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-07T18:20:17.425Z",
               "EditorCaption": ""
@@ -181,19 +341,682 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "ChangePasswordRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:21:21.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contract.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\Contract.csproj",
+              "RelativeDocumentMoniker": "Contract\\Contract.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\Contract.csproj",
+              "RelativeToolTip": "Contract\\Contract.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T15:15:15.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddRoleToUserRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:21:43.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailVerification.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\EmailVerification.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\EmailVerification.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\EmailVerification.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\EmailVerification.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:22:50.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlacklistEntry.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\BlacklistEntry.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\BlacklistEntry.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\BlacklistEntry.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\BlacklistEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T13:40:59.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddRoleToUserCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:26:22.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChangePasswordCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:21:04.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConfirmEmailCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:26:24.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoginCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\LoginCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\LoginCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\LoginCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\LoginCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:26:25.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RefreshTokenCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:26:12.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\RegisterCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\RegisterCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\RegisterCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\RegisterCommandValidator.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:25:57.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResetPasswordCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:14:25.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SendOTPCommandValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\SendOTPCommandValidator.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Validators\\SendOTPCommandValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Validators\\SendOTPCommandValidator.cs",
+              "RelativeToolTip": "Application\\User\\Validators\\SendOTPCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:14:15.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ConfirmEmailRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:21:54.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\LoginRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\LoginRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\LoginRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\LoginRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:21:59.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OTPRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\OTPRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\OTPRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\OTPRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\OTPRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:22:03.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RefreshTokenRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:22:09.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\RegisterRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\RegisterRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\RegisterRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\RegisterRequestValidator.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:18:13.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ResetPasswordRequestValidator.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
+              "RelativeToolTip": "Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:22:24.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presentation\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presentation\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Presentation\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAA4wJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:16:05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\AppUser.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\AppUser.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\AppUser.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:46:37.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AddRoleToUserRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\AddRoleToUserRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\AddRoleToUserRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\AddRoleToUserRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\AddRoleToUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:16:25.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Application.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T15:15:09.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Domain.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T15:15:17.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ChangePasswordRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\ChangePasswordRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\ChangePasswordRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\ChangePasswordRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\ChangePasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:16:18.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ConfirmEmailRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\ConfirmEmailRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\ConfirmEmailRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\ConfirmEmailRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\ConfirmEmailRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:16:11.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\LoginRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\LoginRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:16:04.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OTPRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\OTPRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\OTPRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\OTPRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\OTPRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:15:57.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ResetPasswordRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\ResetPasswordRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\ResetPasswordRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\ResetPasswordRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\ResetPasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:15:32.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RefreshTokenRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\RefreshTokenRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\RefreshTokenRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\RefreshTokenRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\RefreshTokenRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T12:04:09.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserAppService.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\UserAppService.cs",
+              "RelativeDocumentMoniker": "Application\\User\\UserAppService.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\UserAppService.cs",
+              "RelativeToolTip": "Application\\User\\UserAppService.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAmwG4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T12:00:30.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\RegisterRequest.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Contract\\User\\Requests\\RegisterRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:59:58.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IUserAppService.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Abstraction\\IUserAppService.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Abstraction\\IUserAppService.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Abstraction\\IUserAppService.cs",
+              "RelativeToolTip": "Application\\User\\Abstraction\\IUserAppService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:59:33.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
               "Title": "IpBlacklistMiddleware.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\IpBlacklistMiddleware.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Middlewares\\IpBlacklistMiddleware.cs",
               "ToolTip": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\IpBlacklistMiddleware.cs",
               "RelativeToolTip": "Infrastructure\\Middlewares\\IpBlacklistMiddleware.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAUwEAAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-08T12:05:30.713Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 38,
+              "Title": "Services.HostAPI.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Services.HostAPI.csproj",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Services.HostAPI.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Services.HostAPI.csproj",
+              "RelativeToolTip": "Services.HostAPI\\Services.HostAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-07T19:27:36.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserReposatory.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\User\\UserReposatory.cs",
+              "RelativeDocumentMoniker": "Presestance\\Reposatories\\User\\UserReposatory.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\User\\UserReposatory.cs",
+              "RelativeToolTip": "Presestance\\Reposatories\\User\\UserReposatory.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAwwE4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T18:53:49.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ServiceContainer.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\DependancyInjection\\ServiceContainer.cs",
+              "RelativeDocumentMoniker": "Presestance\\DependancyInjection\\ServiceContainer.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\DependancyInjection\\ServiceContainer.cs",
+              "RelativeToolTip": "Presestance\\DependancyInjection\\ServiceContainer.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAEwEQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:58:33.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Services.HostAPI.http",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Services.HostAPI.http",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Services.HostAPI.http",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Services.HostAPI.http",
+              "RelativeToolTip": "Services.HostAPI\\Services.HostAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-09T21:40:44.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SuspiciousActivityMiddleware.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
+              "RelativeToolTip": "Infrastructure\\Middlewares\\SuspiciousActivityMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T18:53:08.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IpBlacklistService.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
+              "RelativeDocumentMoniker": "Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
+              "RelativeToolTip": "Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAADwv74AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:06:12.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IIpBlacklistService.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\common\\IIpBlacklistService.cs",
+              "RelativeDocumentMoniker": "Application\\common\\IIpBlacklistService.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\common\\IIpBlacklistService.cs",
+              "RelativeToolTip": "Application\\common\\IIpBlacklistService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:25:39.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Presestance\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Presestance\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:03:29.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Persistence.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Persistence.csproj",
+              "RelativeDocumentMoniker": "Presestance\\Persistence.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\Persistence.csproj",
+              "RelativeToolTip": "Presestance\\Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T15:15:34.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Services.HostAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T17:59:17.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Background.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Background\\Background.csproj",
+              "RelativeDocumentMoniker": "Background\\Background.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Background\\Background.csproj",
+              "RelativeToolTip": "Background\\Background.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T15:15:14.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DomainShared.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\DomainShared\\DomainShared.csproj",
+              "RelativeDocumentMoniker": "DomainShared\\DomainShared.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\DomainShared\\DomainShared.csproj",
+              "RelativeToolTip": "DomainShared\\DomainShared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T15:15:21.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.json",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\appsettings.json",
+              "RelativeToolTip": "Services.HostAPI\\appsettings.json",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-07T18:06:10.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T15:15:22.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IUserReposatory.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Reposatories\\IUserReposatory.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Reposatories\\IUserReposatory.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Reposatories\\IUserReposatory.cs",
+              "RelativeToolTip": "Application\\User\\Reposatories\\IUserReposatory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:00:45.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "GetUserPermissionsQuery.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\User\\Queries\\GetUserPermissionsQuery.cs",
+              "RelativeDocumentMoniker": "Application\\User\\Queries\\GetUserPermissionsQuery.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\User\\Queries\\GetUserPermissionsQuery.cs",
+              "RelativeToolTip": "Application\\User\\Queries\\GetUserPermissionsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:00:36.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "EntityBase.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\EntityBase.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\EntityBase.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\EntityBase.cs",
+              "RelativeToolTip": "Domain\\Common\\EntityBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:58:04.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AggregateRoot.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\AggregateRoot.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\AggregateRoot.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\AggregateRoot.cs",
+              "RelativeToolTip": "Domain\\Common\\AggregateRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T14:58:02.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
               "Title": "ExceptionHandlingMiddleware.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\ExceptionHandlingMiddleware.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Middlewares\\ExceptionHandlingMiddleware.cs",
@@ -206,33 +1029,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "IpBlacklistService.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
-              "RelativeDocumentMoniker": "Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
-              "RelativeToolTip": "Presestance\\Reposatories\\SecurityServices\\IpBlacklistService.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAhwCMAAAAXAAAAAAAAAA==",
+              "DocumentIndex": 52,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\IDomainEvent.cs",
+              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\IDomainEvent.cs",
+              "RelativeToolTip": "Domain\\Common\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T14:06:12.301Z",
+              "WhenOpened": "2025-08-08T15:31:37.447Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserController.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presentation\\Controllers\\UserController.cs",
-              "RelativeDocumentMoniker": "Presentation\\Controllers\\UserController.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presentation\\Controllers\\UserController.cs",
-              "RelativeToolTip": "Presentation\\Controllers\\UserController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAawCUAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-07T17:16:05Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 56,
               "Title": "RequestTimingMiddleware.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\Middlewares\\RequestTimingMiddleware.cs",
               "RelativeDocumentMoniker": "Infrastructure\\Middlewares\\RequestTimingMiddleware.cs",
@@ -245,7 +1055,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 57,
               "Title": "CorrelationMiddleware.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\ExecutionContext\\CorrelationMiddleware.cs",
               "RelativeDocumentMoniker": "Infrastructure\\ExecutionContext\\CorrelationMiddleware.cs",
@@ -258,20 +1068,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ServiceContainer.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "RelativeDocumentMoniker": "Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "RelativeToolTip": "Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "ViewState": "AgIAAIsAAAAAAAAAAAAEwJQAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T15:58:33.373Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 58,
               "Title": "ValidationBehavior.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\Behavoirs\\ValidationBehavior.cs",
               "RelativeDocumentMoniker": "Application\\Behavoirs\\ValidationBehavior.cs",
@@ -284,7 +1081,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 59,
               "Title": "LoggingBehavior.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\Behavoirs\\LoggingBehavior.cs",
               "RelativeDocumentMoniker": "Application\\Behavoirs\\LoggingBehavior.cs",
@@ -297,7 +1094,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 60,
               "Title": "PerformanceBehavior.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\Behavoirs\\PerformanceBehavior.cs",
               "RelativeDocumentMoniker": "Application\\Behavoirs\\PerformanceBehavior.cs",
@@ -310,20 +1107,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UserReposatory.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\User\\UserReposatory.cs",
-              "RelativeDocumentMoniker": "Presestance\\Reposatories\\User\\UserReposatory.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\Reposatories\\User\\UserReposatory.cs",
-              "RelativeToolTip": "Presestance\\Reposatories\\User\\UserReposatory.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAEwFcAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T18:53:49.368Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 61,
               "Title": "ExecutionContextAccessor.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\ExecutionContext\\ExecutionContextAccessor.cs",
               "RelativeDocumentMoniker": "Infrastructure\\ExecutionContext\\ExecutionContextAccessor.cs",
@@ -336,20 +1120,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Services.HostAPI\\Properties\\launchSettings.json",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Services.HostAPI\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-07T17:59:17.545Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 62,
               "Title": "ServiceContainer.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Infrastructure\\DependancyInjection\\ServiceContainer.cs",
               "RelativeDocumentMoniker": "Infrastructure\\DependancyInjection\\ServiceContainer.cs",
@@ -362,7 +1133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 70,
               "Title": "20250808191323_addblacklist.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Migrations\\20250808191323_addblacklist.cs",
               "RelativeDocumentMoniker": "Presestance\\Migrations\\20250808191323_addblacklist.cs",
@@ -375,7 +1146,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 63,
               "Title": "BlacklistConfigurations.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\EntityConfigurations\\BlacklistConfigurations.cs",
               "RelativeDocumentMoniker": "Presestance\\EntityConfigurations\\BlacklistConfigurations.cs",
@@ -388,7 +1159,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 64,
               "Title": "IEmailSender.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\common\\Email\\IEmailSender.cs",
               "RelativeDocumentMoniker": "Application\\common\\Email\\IEmailSender.cs",
@@ -396,35 +1167,25 @@
               "RelativeToolTip": "Application\\common\\Email\\IEmailSender.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T15:25:36.356Z"
+              "WhenOpened": "2025-08-08T15:25:36.356Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 65,
               "Title": "RefreshTokenConfiguration.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\EntityConfigurations\\RefreshTokenConfiguration.cs",
               "RelativeDocumentMoniker": "Presestance\\EntityConfigurations\\RefreshTokenConfiguration.cs",
               "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\EntityConfigurations\\RefreshTokenConfiguration.cs",
               "RelativeToolTip": "Presestance\\EntityConfigurations\\RefreshTokenConfiguration.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T14:21:01.376Z"
+              "WhenOpened": "2025-08-08T14:21:01.376Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "IDomainEvent.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\IDomainEvent.cs",
-              "RelativeDocumentMoniker": "Domain\\Common\\IDomainEvent.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Common\\IDomainEvent.cs",
-              "RelativeToolTip": "Domain\\Common\\IDomainEvent.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T15:31:37.447Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 66,
               "Title": "EmailVerificationConfiguration.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
               "RelativeDocumentMoniker": "Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
@@ -432,59 +1193,12 @@
               "RelativeToolTip": "Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
               "ViewState": "AgIAAA0AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T14:20:58.016Z"
+              "WhenOpened": "2025-08-08T14:20:58.016Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "Presestance\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Presestance\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "Presestance\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T14:03:29.746Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "BlacklistEntry.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\BlacklistEntry.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\User\\BlacklistEntry.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\BlacklistEntry.cs",
-              "RelativeToolTip": "Domain\\Entities\\User\\BlacklistEntry.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T13:40:59.17Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "AppUser.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\AppUser.cs",
-              "RelativeDocumentMoniker": "Domain\\Entities\\User\\AppUser.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Domain\\Entities\\User\\AppUser.cs",
-              "RelativeToolTip": "Domain\\Entities\\User\\AppUser.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T12:46:37.561Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "IIpBlacklistService.cs",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\common\\IIpBlacklistService.cs",
-              "RelativeDocumentMoniker": "Application\\common\\IIpBlacklistService.cs",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Application\\common\\IIpBlacklistService.cs",
-              "RelativeToolTip": "Application\\common\\IIpBlacklistService.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAxwBMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T12:25:39.708Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 67,
               "Title": "PagedResult.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Application\\common\\PagedResult.cs",
               "RelativeDocumentMoniker": "Application\\common\\PagedResult.cs",
@@ -492,11 +1206,12 @@
               "RelativeToolTip": "Application\\common\\PagedResult.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T12:25:28.125Z"
+              "WhenOpened": "2025-08-08T12:25:28.125Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 69,
               "Title": "20250808093126_init.cs",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Presestance\\Migrations\\20250808093126_init.cs",
               "RelativeDocumentMoniker": "Presestance\\Migrations\\20250808093126_init.cs",
@@ -504,35 +1219,12 @@
               "RelativeToolTip": "Presestance\\Migrations\\20250808093126_init.cs",
               "ViewState": "AgIAAEMAAAAAAAAAAAAgwFUAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-08T09:31:27.158Z"
+              "WhenOpened": "2025-08-08T09:31:27.158Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Services.HostAPI.csproj",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Services.HostAPI.csproj",
-              "RelativeDocumentMoniker": "Services.HostAPI\\Services.HostAPI.csproj",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Services.HostAPI.csproj",
-              "RelativeToolTip": "Services.HostAPI\\Services.HostAPI.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-07T19:27:36.392Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\appsettings.json",
-              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.json",
-              "ToolTip": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\appsettings.json",
-              "RelativeToolTip": "Services.HostAPI\\appsettings.json",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB0AAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-07T18:06:10.643Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 68,
               "Title": "site33347-WebDeploy.pubxml",
               "DocumentMoniker": "D:\\my projects\\EduMultiTenant\\Services.HostAPI\\Properties\\PublishProfiles\\site33347-WebDeploy.pubxml",
               "RelativeDocumentMoniker": "Services.HostAPI\\Properties\\PublishProfiles\\site33347-WebDeploy.pubxml",
@@ -540,7 +1232,8 @@
               "RelativeToolTip": "Services.HostAPI\\Properties\\PublishProfiles\\site33347-WebDeploy.pubxml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
-              "WhenOpened": "2025-08-07T17:59:20.303Z"
+              "WhenOpened": "2025-08-07T17:59:20.303Z",
+              "EditorCaption": ""
             }
           ]
         }

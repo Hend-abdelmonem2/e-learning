@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Migrator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2aadb5617735f6ef7ac0128df7c89e418b65b407")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6f0ac002302fbcdcf92bf01720bacfb209893c6c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Migrator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Migrator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

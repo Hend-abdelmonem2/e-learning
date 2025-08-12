@@ -18,6 +18,7 @@ namespace Presentation.Controllers
 		private readonly IUserAppService _userAppService;
 		private readonly IOtpService _otpService;
 
+
 		public UserController(IUserAppService userAppService, IOtpService otpService)
 		{
 			_userAppService = userAppService;
@@ -28,7 +29,6 @@ namespace Presentation.Controllers
 
 
 		[HttpPost("Login")]
-
 		public async Task<IActionResult> Login([FromBody] LoginRequest request, CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.Login(request, cancellationToken);
@@ -52,7 +52,7 @@ namespace Presentation.Controllers
 		}
 		[HttpPost("RefreshToken")]
 		[Authorize]
-		public async Task<IActionResult> RefreshToken([FromBody] string refreshToken, CancellationToken cancellationToken)
+		public async Task<IActionResult> RefreshToken(RefreshTokenRequest refreshToken, CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.RefreshToken(refreshToken, cancellationToken);
 			if (result.HasError<NotFoundError>())

@@ -2185,7 +2185,8 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
         "dependencies": {
-          "DomainShared": "1.0.0"
+          "DomainShared": "1.0.0",
+          "FluentValidation": "12.0.0"
         },
         "compile": {
           "bin/placeholder/Contract.dll": {}
@@ -4311,7 +4312,8 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
         "dependencies": {
-          "DomainShared": "1.0.0"
+          "DomainShared": "1.0.0",
+          "FluentValidation": "12.0.0"
         },
         "compile": {
           "bin/placeholder/Contract.dll": {}

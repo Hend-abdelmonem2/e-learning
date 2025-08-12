@@ -28,10 +28,11 @@ namespace Persistence.Reposatories.User
 		private readonly ApplicationDbContext dbContext;
 		private readonly IOtpService otpService;
 		private readonly IExecutionContextAccessor executionContextAccessor;
+		private readonly IdentityUser _identityUser;
 
 		public UserReposatory(ITokenService tokenService, UserManager<AppUser> userManager, ApplicationDbContext dbContext, IOtpService otpService, 
-			IExecutionContextAccessor executionContextAccessor ,
-			SignInManager<AppUser> signInManager , RoleManager<IdentityRole<Guid>> roleManager)
+			IExecutionContextAccessor executionContextAccessor,
+			SignInManager<AppUser> signInManager, RoleManager<IdentityRole<Guid>> roleManager, IdentityUser identityUser)
 		{
 			this.tokenService = tokenService;
 			this.userManager = userManager;
@@ -40,6 +41,7 @@ namespace Persistence.Reposatories.User
 			this.executionContextAccessor = executionContextAccessor;
 			this._signInManager = signInManager;
 			this.roleManager = roleManager;
+			_identityUser = identityUser;
 		}
 
 
@@ -70,6 +72,9 @@ namespace Persistence.Reposatories.User
 			{
 				return Result.Fail("Failed to create refresh token");
 			}
+
+
+
 
 			var refreshTokenEntity = new RefreshToken
 			{

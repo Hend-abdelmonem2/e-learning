@@ -10,7 +10,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.WebHost.ConfigureKestrel(options =>
 {
-	options.ListenAnyIP(7067, listenOptions =>
+	options.ListenAnyIP(443, listenOptions =>
 	{
 		listenOptions.UseHttps();
 	});
@@ -21,7 +21,7 @@ builder.WebHost.ConfigureKestrel(options =>
 builder.Services.AddHttpsRedirection(options =>
 {
 	options.RedirectStatusCode = StatusCodes.Status308PermanentRedirect;
-	options.HttpsPort = 7067;//443
+	options.HttpsPort = 443;
 
 });
 
@@ -64,22 +64,34 @@ builder.Services.AddPersistenceServices(builder.Configuration)
 // Compression & Rate Limiting
 builder.Services.AddResponseCompression();
 
+
+builder.WebHost.ConfigureKestrel(options =>
+{
+	options.AddServerHeader = false;// Disable server header don't leak server info
+});
+
 var app = builder.Build();
 
 
+// Security Headers
+app.UseXContentTypeOptions();
+app.UseXfo(options => options.Deny());
+app.UseXXssProtection(options => options.EnabledWithBlockMode());
+app.UseCsp(options => options.DefaultSources(s => s.Self()));
+
+// HTTPS Redirection 
 app.UseHttpsRedirection();
 
-// ?? Global exception handler should be one of the first
+// Exception Handling Middleware 
 app.UseMiddleware<ExceptionHandlingMiddleware>();
 
-
+// HSTS 
 if (!app.Environment.IsDevelopment())
 {
-	app.UseHsts(); //  Production only
+	app.UseHsts();
 }
 
-
-// Swagger and OpenAPI (only in development)
+// Swagger UI 
 if (app.Environment.IsDevelopment())
 {
 	app.MapOpenApi();
@@ -87,37 +99,34 @@ if (app.Environment.IsDevelopment())
 	app.UseSwaggerUI();
 }
 
-// ?? Response compression
+// Response Compression
 app.UseResponseCompression();
 
-// ?? Serve static assets (optional if needed)
+// Static Files
 app.MapStaticAssets();
 
-// ?? IP blocking middleware (early)
-
+// IP Blocking 
 app.UseMiddleware<SuspiciousActivityMiddleware>();
 app.UseMiddleware<IpBlacklistMiddleware>();
 
-// ?? Rate limiting (after blocking, before processing)
+// Rate Limiting 
 app.UseRateLimiter();
 
-// ?? Request timing (for logging execution time)
+// Request Timing Middleware 
 app.UseMiddleware<RequestTimingMiddleware>();
 
-// ?? CORS (before controllers)
-app.UseCors("AllowAngularDev");
-
-// ?? HTTPS redirection
-app.UseHttpsRedirection();
-
-// ?? Correlation ID middleware (set headers for tracing)
+// Correlation Middleware 
 app.UseMiddleware<CorrelationMiddleware>();
 
-// ?? Auth middlewares
+// CORS
+app.UseCors("AllowAngularDev");
+
+// Authentication & Authorization
 app.UseAuthentication();
 app.UseAuthorization();
 
-// ?? Map endpoints/controllers
+// Map Controllers
 app.MapControllers();
 
 app.Run();
+
