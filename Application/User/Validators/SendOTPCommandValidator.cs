@@ -7,11 +7,10 @@ namespace Application.User.Validators
 		{
 			public SendOTPCommandValidator()
 			{
-				RuleFor(x => x.Email)
-					.NotEmpty().WithMessage("Email is required.")
-					.EmailAddress().WithMessage("Invalid email format.")
-					.Matches(@"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$")
-					.WithMessage("Email format is invalid.");
+			RuleFor(x => x.Email)
+				.NotEmpty().WithMessage("Email is required.")
+				.EmailAddress().WithMessage("Invalid email format.");
+					
 			}
 		}
 	

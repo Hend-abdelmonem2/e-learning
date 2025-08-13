@@ -16,11 +16,14 @@ namespace Application.User.Abstraction
 
 		Task<Result> ChangePassword(ChangePasswordRequest request,CancellationToken cancellationToken);
 
-		Task<Result> ConfirmEmail(ConfirmEmailRequest request, CancellationToken cancellationToken);
+		Task<Result<OTPResponse>> ConfirmEmail(ConfirmEmailRequest request, CancellationToken cancellationToken);
 		Task<Result> Logout(CancellationToken cancellationToken);
 
 		Task<Result> AddRoleToUser(AddRoleToUserRequest request);
+		Task<Result<OTPResponse>> VerifyOTP(VerifiyOTPRequest request, CancellationToken cancellationToken);
 
 
 	}
+
+
 }

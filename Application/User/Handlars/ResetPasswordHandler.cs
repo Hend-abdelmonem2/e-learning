@@ -33,7 +33,6 @@ namespace Application.User.Handlars
 			var request = new ResetPasswordRequest
 			{
 				Email = command.Email,
-				OTP = command.OTP,
 				NewPassword = command.NewPassword,
 				ConfirmPassword = command.ConfirmPassword,
 			};

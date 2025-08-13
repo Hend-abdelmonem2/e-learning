@@ -11,8 +11,6 @@
 				.NotEmpty().WithMessage("Email is required.")
 				.EmailAddress().WithMessage("Invalid email format.");
 
-			RuleFor(x => x.OTP)
-				.NotEmpty().WithMessage("OTP is required.");
 
 			RuleFor(x => x.NewPassword)
 				.NotEmpty().WithMessage("New password is required.")

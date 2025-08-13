@@ -68,7 +68,7 @@ namespace Infrastructure.EmailServices
 			}
 
 			var otp = await _db.EmailVerifications
-				.FirstOrDefaultAsync(x => x.UserId == user.Id && x.Code == code && !x.IsUsed);
+				.FirstOrDefaultAsync(x => x.UserId == user.Id && x.Code == code);
 
 			if (otp == null || otp.Expiration < DateTime.UtcNow)
 			{

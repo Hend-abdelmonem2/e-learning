@@ -1,10 +1,11 @@
-﻿using FluentResults;
+﻿using Contract.User.Response;
+using FluentResults;
 using MediatR;
 using System.ComponentModel.DataAnnotations;
 
 namespace Application.User.Commands
 {
-	public class ConfirmEmailCommand:IRequest<Result>
+	public class ConfirmEmailCommand:IRequest<Result<OTPResponse>>
 	{
 		public ConfirmEmailCommand(string email, string otp)
 		{

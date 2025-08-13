@@ -15,8 +15,9 @@ namespace Application.User.Reposatories
 		Task<Result<OTPResponse>> SendOTP(string Email);
 		Task<Result> ResetPassword(ResetPasswordRequest request);
 		Task<Result> ChangePassword(ChangePasswordRequest request);
-		Task<Result> ConfirmEmail(ConfirmEmailRequest request);
+		Task<Result<OTPResponse>> ConfirmEmail(ConfirmEmailRequest request);
 		Task<Result> AddRoleToUser(AddRoleToUserRequest request);
+		Task<Result<OTPResponse>> VerifyOTP(VerifiyOTPRequest request);
 		Task<Result> Logout();
 	}
 }

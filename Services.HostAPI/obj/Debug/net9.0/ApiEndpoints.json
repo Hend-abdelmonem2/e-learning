@@ -83,7 +83,7 @@
     "Parameters": [
       {
         "Name": "refreshToken",
-        "Type": "System.String",
+        "Type": "Contract.User.Request.RefreshTokenRequest",
         "IsRequired": true
       }
     ],
@@ -132,6 +132,22 @@
       {
         "Name": "Email",
         "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Presentation.Controllers.UserController",
+    "Method": "VerifyOTP",
+    "RelativePath": "api/User/Verify-OTP",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Contract.User.Request.VerifiyOTPRequest",
         "IsRequired": true
       }
     ],

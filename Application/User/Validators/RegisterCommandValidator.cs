@@ -10,14 +10,13 @@ namespace Application.User.Validators
 			RuleFor(x => x.Username)
 				.NotEmpty().WithMessage("Username is required.")
 				.MinimumLength(3).WithMessage("Username must be at least 3 characters long.")
-				.MaximumLength(50).WithMessage("Username must not exceed 50 characters.")
-				.Matches("^[a-zA-Z0-9_]*$").WithMessage("Username can only contain letters, numbers, and underscores.");
+				.MaximumLength(50).WithMessage("Username must not exceed 50 characters.");
+
 
 			RuleFor(x => x.Email)
 				.NotEmpty().WithMessage("Email is required.")
-				.EmailAddress().WithMessage("Email must be a valid email address.")
-				.Matches(@"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$")
-				.WithMessage("Email format is invalid.");
+				.EmailAddress().WithMessage("Email must be a valid email address.");
+		
 
 			RuleFor(x => x.Password)
 				.NotEmpty().WithMessage("Password is required.")

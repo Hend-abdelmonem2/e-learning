@@ -20,7 +20,9 @@ namespace Persistence.EntityConfigurations
 				builder.Property(e => e.IsUsed)
 					.IsRequired();
 
-				builder.Property(e => e.UserId)
+			builder.HasQueryFilter(e => !e.IsUsed);
+
+			builder.Property(e => e.UserId)
 					.IsRequired();
 
 				builder.HasOne(e => e.User)

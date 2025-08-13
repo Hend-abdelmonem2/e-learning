@@ -1,9 +1,7 @@
 ﻿using Application.User.Abstraction;
 using Application.User.Commands;
-using Application.User.Queries;
 using Contract.User.Request;
 using Contract.User.Response;
-using DomainShared.Enums;
 using FluentResults;
 using MediatR;
 using Microsoft.Extensions.Logging;
@@ -60,7 +58,7 @@ namespace Application.User
 			return Result.Ok();
 		}
 
-		public async Task<Result> ConfirmEmail(ConfirmEmailRequest request, CancellationToken cancellationToken)
+		public async Task<Result<OTPResponse>> ConfirmEmail(ConfirmEmailRequest request, CancellationToken cancellationToken)
 		{
 			_logger.LogInformation("UserAppService: ConfirmEmail called with request: {@Request}", request);
 			var result = await sender.Send(new ConfirmEmailCommand(request.Email, request.OTP));
@@ -70,7 +68,7 @@ namespace Application.User
 				return Result.Fail(result.Errors);
 			}
 			_logger.LogInformation("UserAppService: ConfirmEmail completed successfully for Email: {Email}", request.Email);
-			return Result.Ok();
+			return Result.Ok(result.Value);
 		}
 
 
@@ -132,7 +130,7 @@ namespace Application.User
 			_logger.LogInformation("UserAppService: Register called with request: {@Request}", request);
 			var result = await sender.
 				Send(new ResetPasswordCommand
-				(request.Email, request.OTP, request.NewPassword, request.NewPassword));
+				(request.Email, request.NewPassword, request.NewPassword));
 			if (result.IsFailed)
 			{
 				_logger.LogError("UserAppService: ResetPassword failed with errors: {@Errors}", result.Errors);
@@ -153,6 +151,24 @@ namespace Application.User
 				return Result.Fail(result.Errors);
 			}
 			_logger.LogInformation("UserAppService: SendOTP completed successfully for Email: {Email}", Email);
+			return Result.Ok(result.Value);
+		}
+
+		public async Task<Result<OTPResponse>> VerifyOTP(VerifiyOTPRequest request, CancellationToken cancellationToken)
+		{
+			_logger.LogInformation("UserAppService: VerifyOTP called with request: {@Request}", request);
+			if (request == null)
+			{
+				_logger.LogError("UserAppService: VerifyOTP called with null request");
+				return Result.Fail("Invalid request");
+			}
+			var result = await sender.Send(new VerifyOTPCommand(request.email,request.otp));
+			if (result.IsFailed)
+			{
+				_logger.LogError("UserAppService: VerifyOTP failed with errors: {@Errors}", result.Errors);
+				return Result.Fail(result.Errors);
+			}
+			_logger.LogInformation("UserAppService: VerifyOTP completed successfully ");
 			return Result.Ok(result.Value);
 		}
 	}

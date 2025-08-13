@@ -28,11 +28,11 @@ namespace Persistence.Reposatories.User
 		private readonly ApplicationDbContext dbContext;
 		private readonly IOtpService otpService;
 		private readonly IExecutionContextAccessor executionContextAccessor;
-		private readonly IdentityUser _identityUser;
+	
 
 		public UserReposatory(ITokenService tokenService, UserManager<AppUser> userManager, ApplicationDbContext dbContext, IOtpService otpService, 
 			IExecutionContextAccessor executionContextAccessor,
-			SignInManager<AppUser> signInManager, RoleManager<IdentityRole<Guid>> roleManager, IdentityUser identityUser)
+			SignInManager<AppUser> signInManager, RoleManager<IdentityRole<Guid>> roleManager)
 		{
 			this.tokenService = tokenService;
 			this.userManager = userManager;
@@ -41,7 +41,7 @@ namespace Persistence.Reposatories.User
 			this.executionContextAccessor = executionContextAccessor;
 			this._signInManager = signInManager;
 			this.roleManager = roleManager;
-			_identityUser = identityUser;
+		
 		}
 
 
@@ -158,26 +158,23 @@ namespace Persistence.Reposatories.User
 		public async Task<Result> ResetPassword(ResetPasswordRequest request)
 		{
 			if (request is null || string.IsNullOrEmpty(request.Email) || 
-				string.IsNullOrEmpty(request.NewPassword) || string.IsNullOrEmpty(request.OTP))
+				string.IsNullOrEmpty(request.NewPassword) )
 			{
 				return Result.Fail("Invalid Reset Password request");
 			}
 
+			if (request.NewPassword != request.ConfirmPassword)
+			{
+				return Result.Fail("Confirm Password dose't matck new password");
+			}
+
 			var email= request.Email;
-			var otp = request.OTP;
+
 
 			var user=await userManager.FindByEmailAsync(email);
 			if (user == null)
 			{
 				return Result.Fail("User not found");
-			}
-
-			var result = await otpService.VerifyOtpAsync(email, otp);
-
-			if(result.IsFailed)
-			{
-				var errors = result.Errors.ToList();
-				return Result.Fail(new Error("Reset Password failed").CausedBy(string.Join(", ", errors)));
 			}
 
 			//Reset new password
@@ -258,7 +255,7 @@ namespace Persistence.Reposatories.User
 			return Result.Ok(otpResponse);
 		}
 
-		public async Task<Result> ConfirmEmail(ConfirmEmailRequest request)
+		public async Task<Result<OTPResponse>> ConfirmEmail(ConfirmEmailRequest request)
 		{
 			if (request is null || string.IsNullOrEmpty(request.Email) || string.IsNullOrEmpty(request.OTP))
 			{
@@ -279,7 +276,10 @@ namespace Persistence.Reposatories.User
 			}
 			user.EmailConfirmed = true;
 			await userManager.UpdateAsync(user);
-			return Result.Ok();
+
+			var otpResponse = new OTPResponse("Email confirmed successfully");
+
+			return Result.Ok(otpResponse);
 		}
 
 		public async Task<Result> Logout()
@@ -337,6 +337,31 @@ namespace Persistence.Reposatories.User
 				return Result.Fail(new Error("Add Role to User failed").CausedBy(string.Join(", ", errors)));
 			}
 			return Result.Ok();
+		}
+
+		public async Task<Result<OTPResponse>> VerifyOTP(VerifiyOTPRequest request)
+		{
+			if (request is null || string.IsNullOrEmpty(request.email) || string.IsNullOrEmpty(request.otp))
+			{
+				return Result.Fail("Invalid Verify OTP request");
+			}
+			var email = request.email;
+			var otp = request.otp;
+			var user = await userManager.FindByEmailAsync(email);
+			if (user == null)
+			{
+				return Result.Fail("User not found");
+			}
+			var result = await otpService.VerifyOtpAsync(email, otp);
+			if (result.IsFailed)
+			{
+				var errors = result.Errors.ToList();
+				return Result.Fail(new Error("Verify OTP failed").CausedBy(string.Join(", ", errors)));
+			}
+
+			var otpResponse = new OTPResponse("OTP verified successfully");
+
+			return Result.Ok(otpResponse);
 		}
 	}
 }

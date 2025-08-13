@@ -1,5 +1,3 @@
-using Application.common;
-using Infrastructure.Blacklist;
 using Infrastructure.DependancyInjection;
 using Infrastructure.ExecutionContext;
 using Infrastructure.Middlewares;
@@ -21,7 +19,7 @@ builder.WebHost.ConfigureKestrel(options =>
 builder.Services.AddHttpsRedirection(options =>
 {
 	options.RedirectStatusCode = StatusCodes.Status308PermanentRedirect;
-	options.HttpsPort = 443;
+	options.HttpsPort = 443;//7067 for development & 443 for production
 
 });
 
@@ -33,12 +31,11 @@ builder.Host.UseSerilog((context, configuration) =>
 	configuration.ReadFrom.Configuration(context.Configuration));
 
 // Controllers + Swagger + OpenAPI
-if (builder.Environment.IsDevelopment())
-{
+
 	builder.Services.AddControllers();
 	builder.Services.AddSwaggerGen();
 	builder.Services.AddOpenApi();
-}
+
 
 
 
@@ -92,12 +89,11 @@ if (!app.Environment.IsDevelopment())
 }
 
 // Swagger UI 
-if (app.Environment.IsDevelopment())
-{
+
 	app.MapOpenApi();
 	app.UseSwagger();
 	app.UseSwaggerUI();
-}
+
 
 // Response Compression
 app.UseResponseCompression();

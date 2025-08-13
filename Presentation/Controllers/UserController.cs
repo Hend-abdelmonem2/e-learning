@@ -16,13 +16,13 @@ namespace Presentation.Controllers
 	public class UserController : ControllerBase
 	{
 		private readonly IUserAppService _userAppService;
-		private readonly IOtpService _otpService;
 
 
-		public UserController(IUserAppService userAppService, IOtpService otpService)
+
+		public UserController(IUserAppService userAppService )
 		{
 			_userAppService = userAppService;
-			_otpService = otpService;
+			
 		}
 
 
@@ -79,9 +79,23 @@ namespace Presentation.Controllers
 			}
 			return result.GetCreatedOrValidationProblem(this, nameof(SendOtp));
 		}
+
+
+		[HttpPost("Verify-OTP")]
+		public async Task<IActionResult> VerifyOTP(VerifiyOTPRequest request, CancellationToken cancellationToken)
+		{
+			var result = await _userAppService.VerifyOTP(request,cancellationToken);
+			if (result.HasError<NotFoundError>())
+			{
+				return NotFound();
+			}
+			return result.GetCreatedOrValidationProblem(this, nameof(VerifyOTP));
+		}
+
+
 		[HttpPost("Reset-Password")]
 
-		public async Task<IActionResult> ResetPassword([FromBody]ResetPasswordRequest request,CancellationToken cancellationToken)
+		public async Task<IActionResult> ResetPassword([FromBody] ResetPasswordRequest request, CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.ResetPassword(request, cancellationToken);
 			if (result.HasError<NotFoundError>())
@@ -91,9 +105,10 @@ namespace Presentation.Controllers
 			return result.GetSuccessOrValidationProblem(this);
 		}
 
-		[HttpPost("Change-Password")]
-		[Authorize]
 
+		[Authorize]
+		[HttpPost("Change-Password")]
+	
 		public async Task<IActionResult> ChangePassword([FromBody]ChangePasswordRequest request,CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.ChangePassword(request, cancellationToken);
@@ -113,7 +128,7 @@ namespace Presentation.Controllers
 			{
 				return NotFound();
 			}
-			return result.GetSuccessOrValidationProblem(this);
+			return result.GetCreatedOrValidationProblem(this, nameof(VerifyOTP));
 		}
 
 		[HttpPost("Logout")]
