@@ -218,3 +218,4 @@ D:\my projects\EduMultiTenant\Services.HostAPI\bin\Debug\net9.0\Polly.Core.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
 D:\my projects\EduMultiTenant\Services.HostAPI\bin\Debug\net9.0\NWebsec.AspNetCore.Core.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\bin\Debug\net9.0\NWebsec.AspNetCore.Middleware.dll
+D:\my projects\EduMultiTenant\Services.HostAPI\bin\Debug\net9.0\appsettings.Production.json

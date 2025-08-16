@@ -15,7 +15,6 @@ builder.WebHost.ConfigureKestrel(options =>
 });
 
 
-
 builder.Services.AddHttpsRedirection(options =>
 {
 	options.RedirectStatusCode = StatusCodes.Status308PermanentRedirect;
@@ -89,10 +88,13 @@ if (!app.Environment.IsDevelopment())
 }
 
 // Swagger UI 
-
+//if(app.Environment.IsDevelopment())
+//{
 	app.MapOpenApi();
 	app.UseSwagger();
 	app.UseSwaggerUI();
+//}
+
 
 
 // Response Compression

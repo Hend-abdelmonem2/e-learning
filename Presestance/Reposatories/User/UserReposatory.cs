@@ -3,19 +3,14 @@ using Application.common.Email;
 using Application.User.Reposatories;
 using Contract.User.Request;
 using Contract.User.Response;
-using Domain.Entities;
 using Domain.Entities.User;
+using DomainShared.Enums;
 using FluentResults;
 using Infrastructure.JwtToken;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Persistence.Data;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+
 
 namespace Persistence.Reposatories.User
 {
@@ -132,7 +127,7 @@ namespace Persistence.Reposatories.User
 				return Result.Fail("User cannot be null");
 			}
 
-	
+
 			var password = user.PasswordHash;
 			user.PasswordHash = null; 
 
@@ -143,13 +138,6 @@ namespace Persistence.Reposatories.User
 				return Result.Fail(new Error("Registration failed").CausedBy(string.Join(", ", errors)));
 			}
 
-			
-			var otpResult = await otpService.SendOtpAsync(user);
-			if (otpResult.IsFailed)
-			{
-				var otpErrors = otpResult.Errors.Select(e => e.Message).ToList();
-				return Result.Fail(new Error("OTP sending failed").CausedBy(string.Join(", ", otpErrors)));
-			}
 
 			return Result.Ok();
 		}
@@ -237,18 +225,18 @@ namespace Persistence.Reposatories.User
 
 		}
 
-		public async Task<Result<OTPResponse>> SendOTP(string Email)
+		public async Task<Result<OTPResponse>> SendOTP(SendOtpRequest request)
 		{
-			if (string.IsNullOrEmpty(Email))
+			if (string.IsNullOrEmpty( request.Email))
 			{
 				return Result.Fail("Email cannot be null or empty");
 			}
-			var user = await userManager.FindByEmailAsync(Email);
+			var user = await userManager.FindByEmailAsync(request.Email);
 			if (user == null)
 			{
 				return Result.Fail("User not found");
 			}
-			 await otpService.SendOtpAsync(user);
+			 await otpService.SendOtpAsync(user, request.Purpose);
 			
 			var otpResponse = new OTPResponse("OTP sent successfully")
 		;

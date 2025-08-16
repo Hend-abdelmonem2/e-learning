@@ -2,6 +2,7 @@
 using Application.User.Commands;
 using Contract.User.Request;
 using Contract.User.Response;
+using DomainShared.Enums;
 using FluentResults;
 using MediatR;
 using Microsoft.Extensions.Logging;
@@ -141,16 +142,16 @@ namespace Application.User
 
 		}
 
-		public async Task<Result<OTPResponse>> SendOTP(string Email, CancellationToken cancellationToken)
+		public async Task<Result<OTPResponse>> SendOTP(SendOtpRequest request, CancellationToken cancellationToken)
 		{
-			_logger.LogInformation("UserAppService: SendOTP called for Email: {Email}", Email);
-			var result = await sender.Send(new SendOTPCommand(Email));
+			_logger.LogInformation("UserAppService: SendOTP called for Email: {Email}", request.Email);
+			var result = await sender.Send(new SendOTPCommand(request.Email,request.Purpose));
 			if (result.IsFailed)
 			{
 				_logger.LogError("UserAppService: SendOTP failed with errors: {@Errors}", result.Errors);
 				return Result.Fail(result.Errors);
 			}
-			_logger.LogInformation("UserAppService: SendOTP completed successfully for Email: {Email}", Email);
+			_logger.LogInformation("UserAppService: SendOTP completed successfully for Email: {Email}", request.Email);
 			return Result.Ok(result.Value);
 		}
 

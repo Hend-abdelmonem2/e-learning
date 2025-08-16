@@ -10,7 +10,7 @@ namespace Application.User.Abstraction
 		Task<Result<TokensDto>> Login(LoginRequest request, CancellationToken cancellationToken);
 		Task<Result<TokensDto>> RefreshToken(RefreshTokenRequest refreshToken,CancellationToken cancellationToken);
 
-		Task<Result<OTPResponse>> SendOTP(string Email, CancellationToken cancellationToken);
+		Task<Result<OTPResponse>> SendOTP(SendOtpRequest request, CancellationToken cancellationToken);
 
 		Task<Result> ResetPassword(ResetPasswordRequest request,CancellationToken cancellationToken);
 

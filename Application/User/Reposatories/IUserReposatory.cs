@@ -12,7 +12,7 @@ namespace Application.User.Reposatories
 		Task<Result> Register(AppUser request);
 		Task<Result<TokensDto>> Login(LoginRequest request);
 		Task<Result<TokensDto>> RefreshToken(string refreshToken);
-		Task<Result<OTPResponse>> SendOTP(string Email);
+		Task<Result<OTPResponse>> SendOTP(SendOtpRequest request);
 		Task<Result> ResetPassword(ResetPasswordRequest request);
 		Task<Result> ChangePassword(ChangePasswordRequest request);
 		Task<Result<OTPResponse>> ConfirmEmail(ConfirmEmailRequest request);

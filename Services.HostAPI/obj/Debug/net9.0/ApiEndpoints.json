@@ -61,7 +61,17 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Contract.User.Response.TokensDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Presentation.Controllers.UserController",
@@ -87,7 +97,17 @@
         "IsRequired": true
       }
     ],
-    "ReturnTypes": []
+    "ReturnTypes": [
+      {
+        "Type": "Contract.User.Response.TokensDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Presentation.Controllers.UserController",
@@ -124,14 +144,14 @@
   {
     "ContainingType": "Presentation.Controllers.UserController",
     "Method": "SendOtp",
-    "RelativePath": "api/User/send-otp/{Email}",
+    "RelativePath": "api/User/send-otp",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "Email",
-        "Type": "System.String",
+        "Name": "request",
+        "Type": "Contract.User.Request.SendOtpRequest",
         "IsRequired": true
       }
     ],

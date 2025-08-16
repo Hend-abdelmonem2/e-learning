@@ -1,6 +1,6 @@
-﻿using Application.common.Email;
-using Application.User.Abstraction;
+﻿using Application.User.Abstraction;
 using Contract.User.Request;
+using Contract.User.Response;
 using Domain;
 using DomainShared.Enums;
 using Microsoft.AspNetCore.Authorization;
@@ -29,14 +29,14 @@ namespace Presentation.Controllers
 
 
 		[HttpPost("Login")]
-		public async Task<IActionResult> Login([FromBody] LoginRequest request, CancellationToken cancellationToken)
+		public async Task<ActionResult<TokensDto>> Login([FromBody] LoginRequest request, CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.Login(request, cancellationToken);
 			if (result.HasError<NotFoundError>())
 			{
 				return NotFound();
 			}
-			return result.GetCreatedOrValidationProblem(this, nameof(Login));
+			return result.GetValueOrValidationProblem(this);
 
 		}
 		[HttpPost("Register")]
@@ -52,14 +52,14 @@ namespace Presentation.Controllers
 		}
 		[HttpPost("RefreshToken")]
 		[Authorize]
-		public async Task<IActionResult> RefreshToken(RefreshTokenRequest refreshToken, CancellationToken cancellationToken)
+		public async Task<ActionResult<TokensDto>> RefreshToken(RefreshTokenRequest refreshToken, CancellationToken cancellationToken)
 		{
 			var result = await _userAppService.RefreshToken(refreshToken, cancellationToken);
 			if (result.HasError<NotFoundError>())
 			{
 				return NotFound();
 			}
-			return result.GetCreatedOrValidationProblem(this, nameof(RefreshToken));
+			return result.GetValueOrValidationProblem(this);
 		}
 
 		/// <summary>
@@ -67,11 +67,11 @@ namespace Presentation.Controllers
 		/// </summary>
 		/// <param name="request">The request containing the user's email.</param>
 		/// <returns>An <see cref="IActionResult"/> indicating the result of the operation.</returns>
-		[HttpPost("send-otp/{Email}")]
+		[HttpPost("send-otp")]
 
-		public async Task<IActionResult> SendOtp(string Email,CancellationToken cancellationToken)
+		public async Task<IActionResult> SendOtp(SendOtpRequest request, CancellationToken cancellationToken)
 		{
-			var result = await _userAppService.SendOTP(Email, cancellationToken);
+			var result = await _userAppService.SendOTP(request, cancellationToken);
 
 			if (result.HasError<NotFoundError>())
 			{

@@ -218,3 +218,4 @@ D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\Services.HostA
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\ref\Services.HostAPI.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\bin\Release\net9.0\NWebsec.AspNetCore.Core.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\bin\Release\net9.0\NWebsec.AspNetCore.Middleware.dll
+D:\my projects\EduMultiTenant\Services.HostAPI\bin\Release\net9.0\appsettings.Production.json

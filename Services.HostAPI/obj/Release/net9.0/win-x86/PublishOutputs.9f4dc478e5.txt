@@ -1,6 +1,7 @@
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Services.HostAPI.exe
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\appsettings.Development.json
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\appsettings.json
+D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\appsettings.Production.json
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Services.HostAPI.dll
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Services.HostAPI.runtimeconfig.json
 D:\my projects\EduMultiTenant\Services.HostAPI\obj\Release\net9.0\win-x86\PubTmp\Out\Services.HostAPI.pdb
