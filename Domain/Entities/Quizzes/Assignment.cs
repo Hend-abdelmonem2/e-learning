@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace Domain.Entities.Quizzes
 {
-    public class Assignment : AggregateRoot
+    public class Assignment : EntityBase
     {
         [ForeignKey("Course")]
         public Guid CourseId { get; set; }

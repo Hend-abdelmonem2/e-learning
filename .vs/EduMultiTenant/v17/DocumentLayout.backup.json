@@ -1,249 +1,345 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\jop\\Edu\\Edu\\",
+  "WorkspaceRootPath": "C:\\Users\\dell\\source\\repos\\E-Learning\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|d:\\jop\\edu\\edu\\domainshared\\enums\\purpose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|solutionrelative:domainshared\\enums\\purpose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|c:\\users\\dell\\source\\repos\\e-learning\\infrastructure\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\jop\\edu\\edu\\services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presestance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\requests\\otprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\otprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\user\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\jop\\edu\\edu\\services.hostapi\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\user\\students\\studentprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\students\\studentprogress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\jop\\edu\\edu\\services.hostapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\user\\students\\studentquizattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\students\\studentquizattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\jop\\edu\\edu\\services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\user\\students\\studentsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user\\students\\studentsubmission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\jop\\edu\\edu\\services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\courses\\mycourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\courses\\mycourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\jop\\edu\\edu\\services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\courses\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\courses\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\jop\\edu\\edu\\presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\courses\\chapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\courses\\chapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|d:\\jop\\edu\\edu\\presentation\\filters\\globalresponsecachefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|solutionrelative:presentation\\filters\\globalresponsecachefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\courses\\certificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\courses\\certificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\jop\\edu\\edu\\presestance\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\transactions\\instructorearning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\transactions\\instructorearning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|d:\\jop\\edu\\edu\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\transactions\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\transactions\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\review\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\review\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\review\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\review\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\quizzes\\quizquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\quizzes\\quizquestion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\quizzes\\quizcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\quizzes\\quizcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\quizzes\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\quizzes\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\quizzes\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\quizzes\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\entities\\quizzes\\valueobjects\\quizoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\quizzes\\valueobjects\\quizoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\mapping\\quizzes\\quizcategoriesdomaintoresponsemappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\mapping\\quizzes\\quizcategoriesdomaintoresponsemappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\mapping\\quizzes\\quizcategoriesrequesttodomainmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\mapping\\quizzes\\quizcategoriesrequesttodomainmappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\jop\\edu\\edu\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\common\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\aggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\entitybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domain\\common\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E7B250F-2DA9-42C7-B59B-D9A8011960FC}|Domain\\Domain.csproj|solutionrelative:domain\\common\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domainshared\\enums\\purpose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|solutionrelative:domainshared\\enums\\purpose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|c:\\users\\dell\\source\\repos\\e-learning\\services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\requests\\otprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\otprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|c:\\users\\dell\\source\\repos\\e-learning\\services.hostapi\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|c:\\users\\dell\\source\\repos\\e-learning\\services.hostapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|c:\\users\\dell\\source\\repos\\e-learning\\services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|c:\\users\\dell\\source\\repos\\e-learning\\services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|c:\\users\\dell\\source\\repos\\e-learning\\services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\services.hostapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\dependancyinjection\\servicecontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presentation\\filters\\globalresponsecachefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|solutionrelative:presentation\\filters\\globalresponsecachefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presestance\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|c:\\users\\dell\\source\\repos\\e-learning\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\behavoirs\\loggingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\behavoirs\\loggingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\behavoirs\\loggingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\behavoirs\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\behavoirs\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\behavoirs\\cachingbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\jop\\edu\\edu\\presestance\\otpservice\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presestance\\otpservice\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\otpservice\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|d:\\jop\\edu\\edu\\infrastructure\\emailservices\\emailsenderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|c:\\users\\dell\\source\\repos\\e-learning\\infrastructure\\emailservices\\emailsenderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09DDF44A-AFA5-468C-A8FF-363902C96789}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\emailservices\\emailsenderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\jop\\edu\\edu\\presestance\\reposatories\\user\\userreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presestance\\reposatories\\user\\userreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\reposatories\\user\\userreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\sendotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\sendotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\sendotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\otprequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\otprequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\otprequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|d:\\jop\\edu\\edu\\domainshared\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|c:\\users\\dell\\source\\repos\\e-learning\\domainshared\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{628F3895-81CB-4F9B-BC37-C9AE19076405}|DomainShared\\DomainShared.csproj|solutionrelative:domainshared\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\userappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\userappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\userappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\sendotphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\sendotphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\sendotphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|d:\\jop\\edu\\edu\\presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|solutionrelative:presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\reposatories\\iuserreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\reposatories\\iuserreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\reposatories\\iuserreposatory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\abstraction\\iuserappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\abstraction\\iuserappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\abstraction\\iuserappservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|d:\\jop\\edu\\edu\\presentation\\extensions\\resultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presentation\\extensions\\resultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{52584983-FDA9-4FA6-AB00-524ABBD23247}|Presentation\\Presentation.csproj|solutionrelative:presentation\\extensions\\resultextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\userrefreshtokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\userrefreshtokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\userrefreshtokenhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\commands\\refreshtokencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\commands\\refreshtokencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\commands\\refreshtokencommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\refreshtokencommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\refreshtokencommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\refreshtokencommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|d:\\jop\\edu\\edu\\services.hostapi\\logs\\log-20250812.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|c:\\users\\dell\\source\\repos\\e-learning\\services.hostapi\\logs\\log-20250812.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{9B73CEE6-6CC4-46ED-9939-92C635D78763}|Services.HostAPI\\Services.HostAPI.csproj|solutionrelative:services.hostapi\\logs\\log-20250812.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\resetpasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\resetpasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\resetpasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\addroletouserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\addroletouserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\addroletouserrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\changepasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\changepasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\changepasswordrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\confirmemailrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\confirmemailrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\confirmemailrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\loginrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\refreshtokenrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\refreshtokenrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\refreshtokenrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\registerrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\validations\\verifyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\validations\\verifyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\validations\\verifyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\registercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\registercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\registercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\resetpasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\resetpasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\resetpasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\commands\\registercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\commands\\registercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\commands\\registercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\logincommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\logincommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\logincommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\confirmemailcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\confirmemailcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\confirmemailcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\changepasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\changepasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\changepasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\addroletousercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\addroletousercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\addroletousercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\verifyotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\verifyotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\verifyotpcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\validators\\resetpasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\validators\\resetpasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\validators\\resetpasswordcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\verifyotphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\verifyotphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\verifyotphandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\requests\\verifiyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\requests\\verifiyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\verifiyotprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|d:\\jop\\edu\\edu\\contract\\user\\requests\\confirmemailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|c:\\users\\dell\\source\\repos\\e-learning\\contract\\user\\requests\\confirmemailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{90A39305-332A-435F-B1F7-E791B481D2BA}|Contract\\Contract.csproj|solutionrelative:contract\\user\\requests\\confirmemailrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\confirmemailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\confirmemailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\confirmemailhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\userregisterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\userregisterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\userregisterhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\userloginhandlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\userloginhandlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\userloginhandlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\changepasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\changepasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\changepasswordhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\handlars\\addroletouserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\handlars\\addroletouserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\handlars\\addroletouserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\commands\\verifyotpcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\commands\\verifyotpcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\commands\\verifyotpcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|d:\\jop\\edu\\edu\\presestance\\entityconfigurations\\emailverificationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|c:\\users\\dell\\source\\repos\\e-learning\\presestance\\entityconfigurations\\emailverificationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6A2C4D5-E2A4-40F5-BCD4-263B38A15C6B}|Presestance\\Persistence.csproj|solutionrelative:presestance\\entityconfigurations\\emailverificationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\commands\\confirmemailcommand.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\commands\\confirmemailcommand.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\commands\\confirmemailcommand.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\user\\commands\\sendotpcommand.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\user\\commands\\sendotpcommand.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\user\\commands\\sendotpcommand.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|d:\\jop\\edu\\edu\\application\\common\\email\\iotpservice.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|c:\\users\\dell\\source\\repos\\e-learning\\application\\common\\email\\iotpservice.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{0AD3A715-3BB3-4084-B461-D560FE8AEE20}|Application\\Application.csproj|solutionrelative:application\\common\\email\\iotpservice.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
@@ -254,136 +350,304 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 4,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.Development.json",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\appsettings.Development.json",
-              "RelativeToolTip": "Services.HostAPI\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-16T15:32:09.58Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\appsettings.json",
-              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.json",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\appsettings.json",
-              "RelativeToolTip": "Services.HostAPI\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-13T11:26:01.545Z"
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\Program.cs",
-              "RelativeDocumentMoniker": "Services.HostAPI\\Program.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\Program.cs",
-              "RelativeToolTip": "Services.HostAPI\\Program.cs",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFkAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-12T13:26:08.388Z"
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "purpose.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\DomainShared\\Enums\\purpose.cs",
-              "RelativeDocumentMoniker": "DomainShared\\Enums\\purpose.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\DomainShared\\Enums\\purpose.cs",
-              "RelativeToolTip": "DomainShared\\Enums\\purpose.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Title": "ServiceContainer.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Infrastructure\\DependancyInjection\\ServiceContainer.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\DependancyInjection\\ServiceContainer.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Infrastructure\\DependancyInjection\\ServiceContainer.cs",
+              "RelativeToolTip": "Infrastructure\\DependancyInjection\\ServiceContainer.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wA8AAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T08:46:16.323Z",
+              "WhenOpened": "2025-08-23T19:30:40.896Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "OTPRequest.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Requests\\OTPRequest.cs",
-              "RelativeDocumentMoniker": "Contract\\User\\Requests\\OTPRequest.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Requests\\OTPRequest.cs",
-              "RelativeToolTip": "Contract\\User\\Requests\\OTPRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\AppUser.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\AppUser.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\AppUser.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T06:59:18.266Z"
+              "WhenOpened": "2025-08-23T19:18:39.027Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Services.HostAPI\\Properties\\launchSettings.json",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Services.HostAPI\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-12T13:27:27.241Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "appsettings.Production.json",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\appsettings.Production.json",
-              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.Production.json",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\appsettings.Production.json",
-              "RelativeToolTip": "Services.HostAPI\\appsettings.Production.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-16T15:38:34.282Z"
+              "DocumentIndex": 8,
+              "Title": "Chapter.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\Chapter.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Courses\\Chapter.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\Chapter.cs",
+              "RelativeToolTip": "Domain\\Entities\\Courses\\Chapter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:44:16.402Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Services.HostAPI.csproj",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\Services.HostAPI.csproj",
-              "RelativeDocumentMoniker": "Services.HostAPI\\Services.HostAPI.csproj",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\Services.HostAPI.csproj",
-              "RelativeToolTip": "Services.HostAPI\\Services.HostAPI.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-16T15:30:18.209Z"
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\Course.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Courses\\Course.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\Course.cs",
+              "RelativeToolTip": "Domain\\Entities\\Courses\\Course.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:26:28.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MyCourse.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\MyCourse.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Courses\\MyCourse.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\MyCourse.cs",
+              "RelativeToolTip": "Domain\\Entities\\Courses\\MyCourse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:26:47.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentProgress.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\Students\\StudentProgress.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\Students\\StudentProgress.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\Students\\StudentProgress.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\Students\\StudentProgress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:02:31.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentQuizAttempt.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\Students\\StudentQuizAttempt.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\Students\\StudentQuizAttempt.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\Students\\StudentQuizAttempt.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\Students\\StudentQuizAttempt.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:02:33.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Presestance\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Presestance\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAA2wDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:03:11.898Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "GlobalResponseCacheFilter.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presentation\\Filters\\GlobalResponseCacheFilter.cs",
-              "RelativeDocumentMoniker": "Presentation\\Filters\\GlobalResponseCacheFilter.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presentation\\Filters\\GlobalResponseCacheFilter.cs",
-              "RelativeToolTip": "Presentation\\Filters\\GlobalResponseCacheFilter.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Title": "Certificate.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\Certificate.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Courses\\Certificate.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Courses\\Certificate.cs",
+              "RelativeToolTip": "Domain\\Entities\\Courses\\Certificate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-16T15:20:33.92Z"
+              "WhenOpened": "2025-08-23T17:44:43.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentSubmission.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\Students\\StudentSubmission.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User\\Students\\StudentSubmission.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\User\\Students\\StudentSubmission.cs",
+              "RelativeToolTip": "Domain\\Entities\\User\\Students\\StudentSubmission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:02:40.174Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "Persistence.csproj",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presestance\\Persistence.csproj",
-              "RelativeDocumentMoniker": "Presestance\\Persistence.csproj",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presestance\\Persistence.csproj",
-              "RelativeToolTip": "Presestance\\Persistence.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-16T15:10:01.528Z"
+              "Title": "InstructorEarning.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Transactions\\InstructorEarning.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Transactions\\InstructorEarning.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Transactions\\InstructorEarning.cs",
+              "RelativeToolTip": "Domain\\Entities\\Transactions\\InstructorEarning.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:02:20.806Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Transactions\\Transaction.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Transactions\\Transaction.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Transactions\\Transaction.cs",
+              "RelativeToolTip": "Domain\\Entities\\Transactions\\Transaction.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:02:13.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Review\\Question.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Review\\Question.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Review\\Question.cs",
+              "RelativeToolTip": "Domain\\Entities\\Review\\Question.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:45:12.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Review\\Review.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Review\\Review.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Review\\Review.cs",
+              "RelativeToolTip": "Domain\\Entities\\Review\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:45:14.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "QuizQuestion.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\QuizQuestion.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Quizzes\\QuizQuestion.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\QuizQuestion.cs",
+              "RelativeToolTip": "Domain\\Entities\\Quizzes\\QuizQuestion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:45:04.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "QuizCategory.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\QuizCategory.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Quizzes\\QuizCategory.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\QuizCategory.cs",
+              "RelativeToolTip": "Domain\\Entities\\Quizzes\\QuizCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T19:04:10.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\Assignment.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Quizzes\\Assignment.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\Assignment.cs",
+              "RelativeToolTip": "Domain\\Entities\\Quizzes\\Assignment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:44:59.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Quiz.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\Quiz.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Quizzes\\Quiz.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Entities\\Quizzes\\Quiz.cs",
+              "RelativeToolTip": "Domain\\Entities\\Quizzes\\Quiz.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:44:57.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "QuizOption.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Domain\\Entities\\Quizzes\\ValueObjects\\QuizOption.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Quizzes\\ValueObjects\\QuizOption.cs",
+              "ToolTip": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Domain\\Entities\\Quizzes\\ValueObjects\\QuizOption.cs",
+              "RelativeToolTip": "Domain\\Entities\\Quizzes\\ValueObjects\\QuizOption.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:45:06.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "QuizCategoriesDomainToResponseMappingExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Mapping\\Quizzes\\QuizCategoriesDomainToResponseMappingExtensions.cs",
+              "RelativeDocumentMoniker": "Application\\Mapping\\Quizzes\\QuizCategoriesDomainToResponseMappingExtensions.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Mapping\\Quizzes\\QuizCategoriesDomainToResponseMappingExtensions.cs",
+              "RelativeToolTip": "Application\\Mapping\\Quizzes\\QuizCategoriesDomainToResponseMappingExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:58:53.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "QuizCategoriesRequestToDomainMappingExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Mapping\\Quizzes\\QuizCategoriesRequestToDomainMappingExtensions.cs",
+              "RelativeDocumentMoniker": "Application\\Mapping\\Quizzes\\QuizCategoriesRequestToDomainMappingExtensions.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Mapping\\Quizzes\\QuizCategoriesRequestToDomainMappingExtensions.cs",
+              "RelativeToolTip": "Application\\Mapping\\Quizzes\\QuizCategoriesRequestToDomainMappingExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T18:59:02.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
               "Title": "Domain.csproj",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Domain\\Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Domain\\Domain.csproj",
               "RelativeDocumentMoniker": "Domain\\Domain.csproj",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Domain\\Domain.csproj",
+              "ToolTip": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Domain\\Domain.csproj",
               "RelativeToolTip": "Domain\\Domain.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -391,11 +655,167 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 22,
+              "Title": "AggregateRoot.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Common\\AggregateRoot.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\AggregateRoot.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Common\\AggregateRoot.cs",
+              "RelativeToolTip": "Domain\\Common\\AggregateRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:23:01.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Common\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\IDomainEvent.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Common\\IDomainEvent.cs",
+              "RelativeToolTip": "Domain\\Common\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:23:12.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EntityBase.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Common\\EntityBase.cs",
+              "RelativeDocumentMoniker": "Domain\\Common\\EntityBase.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Domain\\Common\\EntityBase.cs",
+              "RelativeToolTip": "Domain\\Common\\EntityBase.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T17:23:05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\appsettings.Development.json",
+              "RelativeToolTip": "Services.HostAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T15:32:09.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\appsettings.json",
+              "RelativeToolTip": "Services.HostAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-13T11:26:01.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\Program.cs",
+              "RelativeToolTip": "Services.HostAPI\\Program.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T13:26:08.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "purpose.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\DomainShared\\Enums\\purpose.cs",
+              "RelativeDocumentMoniker": "DomainShared\\Enums\\purpose.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\DomainShared\\Enums\\purpose.cs",
+              "RelativeToolTip": "DomainShared\\Enums\\purpose.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T08:46:16.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OTPRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Requests\\OTPRequest.cs",
+              "RelativeDocumentMoniker": "Contract\\User\\Requests\\OTPRequest.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Requests\\OTPRequest.cs",
+              "RelativeToolTip": "Contract\\User\\Requests\\OTPRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:59:18.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Services.HostAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T13:27:27.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "Services.HostAPI\\appsettings.Production.json",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\appsettings.Production.json",
+              "RelativeToolTip": "Services.HostAPI\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-16T15:38:34.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Services.HostAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Services.HostAPI\\Services.HostAPI.csproj",
+              "RelativeDocumentMoniker": "Services.HostAPI\\Services.HostAPI.csproj",
+              "ToolTip": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Services.HostAPI\\Services.HostAPI.csproj",
+              "RelativeToolTip": "Services.HostAPI\\Services.HostAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T15:30:18.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "GlobalResponseCacheFilter.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presentation\\Filters\\GlobalResponseCacheFilter.cs",
+              "RelativeDocumentMoniker": "Presentation\\Filters\\GlobalResponseCacheFilter.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presentation\\Filters\\GlobalResponseCacheFilter.cs",
+              "RelativeToolTip": "Presentation\\Filters\\GlobalResponseCacheFilter.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T15:20:33.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Persistence.csproj",
+              "DocumentMoniker": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Presestance\\Persistence.csproj",
+              "RelativeDocumentMoniker": "Presestance\\Persistence.csproj",
+              "ToolTip": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Presestance\\Persistence.csproj",
+              "RelativeToolTip": "Presestance\\Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T15:10:01.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
               "Title": "Infrastructure.csproj",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Infrastructure\\Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Infrastructure\\Infrastructure.csproj",
               "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Infrastructure\\Infrastructure.csproj",
               "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -403,11 +823,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 37,
               "Title": "LoggingBehavior.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\Behavoirs\\LoggingBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Behavoirs\\LoggingBehavior.cs",
               "RelativeDocumentMoniker": "Application\\Behavoirs\\LoggingBehavior.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\Behavoirs\\LoggingBehavior.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Behavoirs\\LoggingBehavior.cs",
               "RelativeToolTip": "Application\\Behavoirs\\LoggingBehavior.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -415,11 +835,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 33,
               "Title": "ServiceContainer.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presestance\\DependancyInjection\\ServiceContainer.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\DependancyInjection\\ServiceContainer.cs",
               "RelativeDocumentMoniker": "Presestance\\DependancyInjection\\ServiceContainer.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presestance\\DependancyInjection\\ServiceContainer.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\DependancyInjection\\ServiceContainer.cs",
               "RelativeToolTip": "Presestance\\DependancyInjection\\ServiceContainer.cs",
               "ViewState": "AgIAABoAAAAAAAAAAAAAANEAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -427,11 +847,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 38,
               "Title": "CachingBehavior.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\Behavoirs\\CachingBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Behavoirs\\CachingBehavior.cs",
               "RelativeDocumentMoniker": "Application\\Behavoirs\\CachingBehavior.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\Behavoirs\\CachingBehavior.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\Behavoirs\\CachingBehavior.cs",
               "RelativeToolTip": "Application\\Behavoirs\\CachingBehavior.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -439,11 +859,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 39,
               "Title": "OtpService.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presestance\\OTPService\\OtpService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\OTPService\\OtpService.cs",
               "RelativeDocumentMoniker": "Presestance\\OTPService\\OtpService.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presestance\\OTPService\\OtpService.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\OTPService\\OtpService.cs",
               "RelativeToolTip": "Presestance\\OTPService\\OtpService.cs",
               "ViewState": "AgIAACoAAAAAAAAAAAAAADYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -451,11 +871,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 40,
               "Title": "EmailSenderService.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Infrastructure\\EmailServices\\EmailSenderService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Infrastructure\\EmailServices\\EmailSenderService.cs",
               "RelativeDocumentMoniker": "Infrastructure\\EmailServices\\EmailSenderService.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Infrastructure\\EmailServices\\EmailSenderService.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Infrastructure\\EmailServices\\EmailSenderService.cs",
               "RelativeToolTip": "Infrastructure\\EmailServices\\EmailSenderService.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAowDwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -463,11 +883,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 41,
               "Title": "UserReposatory.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presestance\\Reposatories\\User\\UserReposatory.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\Reposatories\\User\\UserReposatory.cs",
               "RelativeDocumentMoniker": "Presestance\\Reposatories\\User\\UserReposatory.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presestance\\Reposatories\\User\\UserReposatory.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\Reposatories\\User\\UserReposatory.cs",
               "RelativeToolTip": "Presestance\\Reposatories\\User\\UserReposatory.cs",
               "ViewState": "AgIAAOsAAAAAAAAAAAAswOsAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -475,11 +895,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 43,
               "Title": "OTPRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\OTPRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\OTPRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\OTPRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\OTPRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\OTPRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\OTPRequestValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -487,11 +907,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 44,
               "Title": "UserRoles.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\DomainShared\\Enums\\UserRoles.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\DomainShared\\Enums\\UserRoles.cs",
               "RelativeDocumentMoniker": "DomainShared\\Enums\\UserRoles.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\DomainShared\\Enums\\UserRoles.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\DomainShared\\Enums\\UserRoles.cs",
               "RelativeToolTip": "DomainShared\\Enums\\UserRoles.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAmwBEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -499,11 +919,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 45,
               "Title": "UserAppService.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\UserAppService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\UserAppService.cs",
               "RelativeDocumentMoniker": "Application\\User\\UserAppService.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\UserAppService.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\UserAppService.cs",
               "RelativeToolTip": "Application\\User\\UserAppService.cs",
               "ViewState": "AgIAAI0AAAAAAAAAAAAvwJYAAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -511,11 +931,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 42,
               "Title": "SendOTPCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\SendOTPCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\SendOTPCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\SendOTPCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\SendOTPCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\SendOTPCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\SendOTPCommandValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAswBAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -523,11 +943,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 46,
               "Title": "SendOTPHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\SendOTPHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\SendOTPHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\SendOTPHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\SendOTPHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\SendOTPHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\SendOTPHandler.cs",
               "ViewState": "AgIAABQAAAAAAAAAAAAswCEAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -535,11 +955,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 47,
               "Title": "UserController.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presentation\\Controllers\\UserController.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presentation\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "Presentation\\Controllers\\UserController.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presentation\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presentation\\Controllers\\UserController.cs",
               "RelativeToolTip": "Presentation\\Controllers\\UserController.cs",
               "ViewState": "AgIAAD4AAAAAAAAAAAAIwE0AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -547,11 +967,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 48,
               "Title": "IUserReposatory.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Reposatories\\IUserReposatory.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Reposatories\\IUserReposatory.cs",
               "RelativeDocumentMoniker": "Application\\User\\Reposatories\\IUserReposatory.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Reposatories\\IUserReposatory.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Reposatories\\IUserReposatory.cs",
               "RelativeToolTip": "Application\\User\\Reposatories\\IUserReposatory.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAewAsAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -559,11 +979,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 49,
               "Title": "IUserAppService.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Abstraction\\IUserAppService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Abstraction\\IUserAppService.cs",
               "RelativeDocumentMoniker": "Application\\User\\Abstraction\\IUserAppService.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Abstraction\\IUserAppService.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Abstraction\\IUserAppService.cs",
               "RelativeToolTip": "Application\\User\\Abstraction\\IUserAppService.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAIAwwAwAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -571,11 +991,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 84,
               "Title": "IOtpService.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\common\\Email\\IOtpService.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\common\\Email\\IOtpService.cs",
               "RelativeDocumentMoniker": "Application\\common\\Email\\IOtpService.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\common\\Email\\IOtpService.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\common\\Email\\IOtpService.cs",
               "RelativeToolTip": "Application\\common\\Email\\IOtpService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -583,11 +1003,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 83,
               "Title": "SendOTPCommand.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\SendOTPCommand.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\SendOTPCommand.cs",
               "RelativeDocumentMoniker": "Application\\User\\Commands\\SendOTPCommand.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\SendOTPCommand.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\SendOTPCommand.cs",
               "RelativeToolTip": "Application\\User\\Commands\\SendOTPCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -595,11 +1015,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 51,
               "Title": "UserRefreshTokenHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\UserRefreshTokenHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\UserRefreshTokenHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\UserRefreshTokenHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\UserRefreshTokenHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\UserRefreshTokenHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\UserRefreshTokenHandler.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAvwCkAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -607,11 +1027,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 50,
               "Title": "ResultExtensions.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presentation\\Extensions\\ResultExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presentation\\Extensions\\ResultExtensions.cs",
               "RelativeDocumentMoniker": "Presentation\\Extensions\\ResultExtensions.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presentation\\Extensions\\ResultExtensions.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presentation\\Extensions\\ResultExtensions.cs",
               "RelativeToolTip": "Presentation\\Extensions\\ResultExtensions.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAnwCYAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -619,11 +1039,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 52,
               "Title": "RefreshTokenCommand.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\RefreshTokenCommand.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\RefreshTokenCommand.cs",
               "RelativeDocumentMoniker": "Application\\User\\Commands\\RefreshTokenCommand.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\RefreshTokenCommand.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\RefreshTokenCommand.cs",
               "RelativeToolTip": "Application\\User\\Commands\\RefreshTokenCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -631,11 +1051,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 53,
               "Title": "RefreshTokenCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\RefreshTokenCommandValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -643,11 +1063,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 54,
               "Title": "log-20250812.txt",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\logs\\log-20250812.txt",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\logs\\log-20250812.txt",
               "RelativeDocumentMoniker": "Services.HostAPI\\logs\\log-20250812.txt",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Services.HostAPI\\logs\\log-20250812.txt",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Services.HostAPI\\logs\\log-20250812.txt",
               "RelativeToolTip": "Services.HostAPI\\logs\\log-20250812.txt",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
@@ -655,11 +1075,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 55,
               "Title": "ResetPasswordRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\ResetPasswordRequestValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -667,11 +1087,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 56,
               "Title": "AddRoleToUserRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\AddRoleToUserRequestValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -679,11 +1099,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 57,
               "Title": "ChangePasswordRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\ChangePasswordRequestValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -691,11 +1111,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 58,
               "Title": "ConfirmEmailRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\ConfirmEmailRequestValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -703,11 +1123,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 59,
               "Title": "LoginRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\LoginRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\LoginRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\LoginRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\LoginRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\LoginRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\LoginRequestValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -715,11 +1135,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 60,
               "Title": "RefreshTokenRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\RefreshTokenRequestValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -727,11 +1147,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 61,
               "Title": "RegisterRequestValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\RegisterRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\RegisterRequestValidator.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\RegisterRequestValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\RegisterRequestValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\RegisterRequestValidator.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\RegisterRequestValidator.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -739,11 +1159,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 62,
               "Title": "VerifyOTPRequest.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\VerifyOTPRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\VerifyOTPRequest.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Validations\\VerifyOTPRequest.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Validations\\VerifyOTPRequest.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Validations\\VerifyOTPRequest.cs",
               "RelativeToolTip": "Contract\\User\\Validations\\VerifyOTPRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -751,11 +1171,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 65,
               "Title": "RegisterCommand.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\RegisterCommand.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\RegisterCommand.cs",
               "RelativeDocumentMoniker": "Application\\User\\Commands\\RegisterCommand.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\RegisterCommand.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\RegisterCommand.cs",
               "RelativeToolTip": "Application\\User\\Commands\\RegisterCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -763,11 +1183,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 67,
               "Title": "ConfirmEmailCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\ConfirmEmailCommandValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -775,11 +1195,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 64,
               "Title": "ResetPasswordHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\ResetPasswordHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\ResetPasswordHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\ResetPasswordHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\ResetPasswordHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\ResetPasswordHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\ResetPasswordHandler.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAQwBcAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -787,11 +1207,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 63,
               "Title": "RegisterCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\RegisterCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\RegisterCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\RegisterCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\RegisterCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\RegisterCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\RegisterCommandValidator.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -799,11 +1219,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 68,
               "Title": "ChangePasswordCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\ChangePasswordCommandValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -811,11 +1231,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 69,
               "Title": "AddRoleToUserCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\AddRoleToUserCommandValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -823,11 +1243,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 66,
               "Title": "LoginCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\LoginCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\LoginCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\LoginCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\LoginCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\LoginCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\LoginCommandValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -835,11 +1255,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 70,
               "Title": "VerifyOTPCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\VerifyOTPCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\VerifyOTPCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\VerifyOTPCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\VerifyOTPCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\VerifyOTPCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\VerifyOTPCommandValidator.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -847,11 +1267,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 71,
               "Title": "ResetPasswordCommandValidator.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
               "RelativeDocumentMoniker": "Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
               "RelativeToolTip": "Application\\User\\Validators\\ResetPasswordCommandValidator.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -859,11 +1279,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 72,
               "Title": "VerifyOtpHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\VerifyOtpHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\VerifyOtpHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\VerifyOtpHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\VerifyOtpHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\VerifyOtpHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\VerifyOtpHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -871,11 +1291,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 73,
               "Title": "VerifiyOtpRequest.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Requests\\VerifiyOtpRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Requests\\VerifiyOtpRequest.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Requests\\VerifiyOtpRequest.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Requests\\VerifiyOtpRequest.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Requests\\VerifiyOtpRequest.cs",
               "RelativeToolTip": "Contract\\User\\Requests\\VerifiyOtpRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -883,11 +1303,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 74,
               "Title": "ConfirmEmailRequest.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Contract\\User\\Requests\\ConfirmEmailRequest.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Requests\\ConfirmEmailRequest.cs",
               "RelativeDocumentMoniker": "Contract\\User\\Requests\\ConfirmEmailRequest.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Contract\\User\\Requests\\ConfirmEmailRequest.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Contract\\User\\Requests\\ConfirmEmailRequest.cs",
               "RelativeToolTip": "Contract\\User\\Requests\\ConfirmEmailRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -895,11 +1315,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 76,
               "Title": "UserRegisterHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\UserRegisterHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\UserRegisterHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\UserRegisterHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\UserRegisterHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\UserRegisterHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\UserRegisterHandler.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAQwBsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -907,11 +1327,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 75,
               "Title": "ConfirmEmailHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\ConfirmEmailHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\ConfirmEmailHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\ConfirmEmailHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\ConfirmEmailHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\ConfirmEmailHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\ConfirmEmailHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -919,11 +1339,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 77,
               "Title": "UserLoginHandlar.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\UserLoginHandlar.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\UserLoginHandlar.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\UserLoginHandlar.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\UserLoginHandlar.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\UserLoginHandlar.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\UserLoginHandlar.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -931,11 +1351,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 78,
               "Title": "ChangePasswordHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\ChangePasswordHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\ChangePasswordHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\ChangePasswordHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\ChangePasswordHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\ChangePasswordHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\ChangePasswordHandler.cs",
               "ViewState": "AgIAACEAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -943,11 +1363,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 79,
               "Title": "AddRoleToUserHandler.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\AddRoleToUserHandler.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\AddRoleToUserHandler.cs",
               "RelativeDocumentMoniker": "Application\\User\\Handlars\\AddRoleToUserHandler.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Handlars\\AddRoleToUserHandler.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Handlars\\AddRoleToUserHandler.cs",
               "RelativeToolTip": "Application\\User\\Handlars\\AddRoleToUserHandler.cs",
               "ViewState": "AgIAADAAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -955,11 +1375,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 80,
               "Title": "VerifyOTPCommand.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\VerifyOTPCommand.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\VerifyOTPCommand.cs",
               "RelativeDocumentMoniker": "Application\\User\\Commands\\VerifyOTPCommand.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\VerifyOTPCommand.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\VerifyOTPCommand.cs",
               "RelativeToolTip": "Application\\User\\Commands\\VerifyOTPCommand.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -967,11 +1387,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 82,
               "Title": "ConfirmEmailCommand.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\ConfirmEmailCommand.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\ConfirmEmailCommand.cs",
               "RelativeDocumentMoniker": "Application\\User\\Commands\\ConfirmEmailCommand.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Application\\User\\Commands\\ConfirmEmailCommand.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Application\\User\\Commands\\ConfirmEmailCommand.cs",
               "RelativeToolTip": "Application\\User\\Commands\\ConfirmEmailCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -979,11 +1399,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 81,
               "Title": "EmailVerificationConfiguration.cs",
-              "DocumentMoniker": "D:\\jop\\Edu\\Edu\\Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
               "RelativeDocumentMoniker": "Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
-              "ToolTip": "D:\\jop\\Edu\\Edu\\Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
+              "ToolTip": "C:\\Users\\dell\\source\\repos\\E-Learning\\Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
               "RelativeToolTip": "Presestance\\EntityConfigurations\\EmailVerificationConfiguration.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

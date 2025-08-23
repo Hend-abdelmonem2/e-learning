@@ -6,9 +6,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Domain.Entities.Quizzes
+namespace Domain.Entities.Quizzes.ValueObjects
 {
-    public class QuizOption : AggregateRoot
+    public sealed record QuizOption 
     {
         [ForeignKey("QuizQuestion")]
         public Guid QuizQuestionId { get; set; }
@@ -21,7 +21,6 @@ namespace Domain.Entities.Quizzes
         // Navigation Properties
         public QuizQuestion QuizQuestion { get; set; } = null!;
 
-        public QuizOption() : base() { }
-        public QuizOption(Guid id) : base(id) { }
+
     }
 }

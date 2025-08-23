@@ -1,4 +1,5 @@
-﻿using DomainShared.Quiz;
+﻿using Domain.Entities.Quizzes.ValueObjects;
+using DomainShared.Quiz;
 using Microsoft.VisualBasic.FileIO;
 using System;
 using System.Collections.Generic;
@@ -10,7 +11,7 @@ using System.Threading.Tasks;
 
 namespace Domain.Entities.Quizzes
 {
-    public class QuizQuestion : AggregateRoot
+    public class QuizQuestion : EntityBase
     {
         [ForeignKey("Quiz")]
         public Guid QuizId { get; set; }

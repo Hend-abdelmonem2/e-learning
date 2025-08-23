@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace Domain.Entities.User.Students
 {
-    public class StudentSubmission : AggregateRoot
+    public class StudentSubmission : EntityBase
     {
         [ForeignKey("User")]
         public Guid UserId { get; set; }

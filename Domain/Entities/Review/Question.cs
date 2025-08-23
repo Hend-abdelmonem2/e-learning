@@ -11,7 +11,7 @@ using System.Threading.Tasks;
 
 namespace Domain.Entities.Review
 {
-    public class Question : AggregateRoot
+    public class Question : EntityBase
     {
         [ForeignKey("Course")]
         public Guid CourseId { get; set; }

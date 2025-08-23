@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace Domain.Entities.User.Students
 {
-    public class StudentProgress : AggregateRoot
+    public class StudentProgress : EntityBase
     {
         [ForeignKey("User")]
         public Guid UserId { get; set; }

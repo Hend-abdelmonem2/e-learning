@@ -1078,25 +1078,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\HP\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {},
-    "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder": {}
+    "C:\\Users\\dell\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\jop\\Edu\\backend\\Edu\\Application\\Application.csproj",
+      "projectUniqueName": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Application\\Application.csproj",
       "projectName": "Application",
-      "projectPath": "D:\\jop\\Edu\\backend\\Edu\\Application\\Application.csproj",
-      "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-      "outputPath": "D:\\jop\\Edu\\backend\\Edu\\Application\\obj\\",
+      "projectPath": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Application\\Application.csproj",
+      "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
-        "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\dell\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1105,18 +1103,17 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "D:\\jop\\Edu\\backend\\Edu\\Contract\\Contract.csproj": {
-              "projectPath": "D:\\jop\\Edu\\backend\\Edu\\Contract\\Contract.csproj"
+            "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Contract\\Contract.csproj": {
+              "projectPath": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Contract\\Contract.csproj"
             },
-            "D:\\jop\\Edu\\backend\\Edu\\Domain\\Domain.csproj": {
-              "projectPath": "D:\\jop\\Edu\\backend\\Edu\\Domain\\Domain.csproj"
+            "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Domain\\Domain.csproj": {
+              "projectPath": "C:\\Users\\dell\\Source\\Repos\\E-Learning\\Domain\\Domain.csproj"
             }
           }
         }

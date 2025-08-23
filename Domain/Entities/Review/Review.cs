@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace Domain.Entities.Review
 {
-    public class Review : AggregateRoot
+    public class Review : EntityBase
     {
         [ForeignKey("User")]
         public Guid UserId { get; set; }
