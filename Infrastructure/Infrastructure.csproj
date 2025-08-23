@@ -7,6 +7,15 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Blacklist\**" />
+    <Compile Remove="Configurations\**" />
+    <EmbeddedResource Remove="Blacklist\**" />
+    <EmbeddedResource Remove="Configurations\**" />
+    <None Remove="Blacklist\**" />
+    <None Remove="Configurations\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.7" />
     <PackageReference Include="Microsoft.AspNetCore.Authorization" Version="9.0.7" />
 	  <PackageReference Include="Microsoft.AspNetCore.App" Version="9.0.0" />
@@ -23,11 +32,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Application\Application.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="Blacklist\" />
-    <Folder Include="Configurations\" />
   </ItemGroup>
 
 </Project>
