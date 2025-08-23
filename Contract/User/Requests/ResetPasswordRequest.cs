@@ -6,8 +6,7 @@ namespace Contract.User.Request
 	{
 		[Required]
 		public string Email { get; set; } = string.Empty;
-		[Required]
-		public string OTP { get; set; }
+
 		[Required]
 		public string NewPassword { get; set; }
 

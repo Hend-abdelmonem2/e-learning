@@ -18,9 +18,9 @@ namespace Persistence.Data
 		}
 
 		public DbSet<RefreshToken> RefreshTokens { get; set; } = default!;
-		public DbSet<Permission> Permissions { get; set; } = default!;
-		public DbSet<RolesToPermissions> RolePermissions { get; set; } = default!;
 		public DbSet<EmailVerification> EmailVerifications { get; set; } = default!;
+		public DbSet<BlacklistEntry> BlacklistEntries { get; set; } = default!;
+
 
 
 		protected override void OnModelCreating(ModelBuilder builder)

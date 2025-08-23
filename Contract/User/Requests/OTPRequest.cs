@@ -1,11 +1,12 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using DomainShared.Enums;
+using System.ComponentModel.DataAnnotations;
 
 namespace Contract.User.Request
 {
-	public sealed class OTPRequest
+	public class SendOtpRequest
 	{
-		[Required]
-		public string Email { get; set; } = string.Empty;
+		public string Email { get; set; }
+		public purpose Purpose { get; set; } 
 	}
 
 }

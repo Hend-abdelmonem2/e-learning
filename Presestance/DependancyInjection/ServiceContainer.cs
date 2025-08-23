@@ -5,6 +5,7 @@ using Application.User;
 using Application.User.Abstraction;
 using Application.User.Reposatories;
 using Domain.Entities.User;
+using Infrastructure.Blacklist;
 using Infrastructure.EmailServices;
 using MediatR;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -19,7 +20,9 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.IdentityModel.Tokens;
 using Persistence.Data;
 using Persistence.Reposatories.User;
+using System.IO.Compression;
 using System.Text;
+using System.Text.Json.Serialization;
 using System.Threading.RateLimiting;
 
 namespace Persistence.DependancyInjection
@@ -63,7 +66,7 @@ namespace Persistence.DependancyInjection
 				options.SignIn.RequireConfirmedPhoneNumber = false;
 				options.SignIn.RequireConfirmedAccount = true;
 
-
+				// protected from brute force attacks
 				options.Lockout.MaxFailedAccessAttempts = 5;
 				options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(15);
 				options.Lockout.AllowedForNewUsers = true;
@@ -99,22 +102,31 @@ namespace Persistence.DependancyInjection
 			services.AddScoped<IUserAppService, UserAppService>();
 			services.AddScoped<IUserReposatory, UserReposatory>();
 
-			// Add Response Compression
-			services.AddResponseCompression(options =>
+
+
+			// Configure Response Compression
+			services.Configure<BrotliCompressionProviderOptions>(options =>
 			{
-				options.EnableForHttps = true; 
-				options.Providers.Add<GzipCompressionProvider>(); 
-																
-				options.MimeTypes = ResponseCompressionDefaults.MimeTypes.Concat(new[]
-				{
-		          "application/json"
-	         });
+				options.Level = CompressionLevel.Fastest;
 			});
 
-			// Configure Gzip Compression
 			services.Configure<GzipCompressionProviderOptions>(options =>
 			{
-				options.Level = System.IO.Compression.CompressionLevel.Optimal; 
+				options.Level = CompressionLevel.Fastest;
+			});
+
+			services.AddResponseCompression(options =>
+			{
+				options.EnableForHttps = true;
+
+				options.Providers.Add<BrotliCompressionProvider>();
+				options.Providers.Add<GzipCompressionProvider>();
+
+				options.MimeTypes = ResponseCompressionDefaults.MimeTypes.Concat(new[]
+				{
+					"application/json",
+					"image/svg+xml",
+				});
 			});
 
 
@@ -146,7 +158,15 @@ namespace Persistence.DependancyInjection
 
 			});
 
-	
+			services.AddScoped<IIpBlacklistService, IpBlacklistService>();
+
+
+
+			services.AddControllers()
+	           .AddJsonOptions(opt =>
+	           {
+		          opt.JsonSerializerOptions.Converters.Add(new JsonStringEnumConverter());
+	           });
 
 			return services;
 		}

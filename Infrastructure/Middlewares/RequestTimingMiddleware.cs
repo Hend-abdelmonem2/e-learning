@@ -4,23 +4,20 @@ using System.Diagnostics;
 
 namespace Infrastructure.Middlewares
 {
-	public class RequestTimingMiddleware
+	public class RequestTimingMiddleware : IMiddleware
 	{
-		private readonly RequestDelegate _next;
 		private readonly ILogger<RequestTimingMiddleware> _logger;
 
-		public RequestTimingMiddleware(RequestDelegate next, ILogger<RequestTimingMiddleware> logger)
+		public RequestTimingMiddleware(ILogger<RequestTimingMiddleware> logger)
 		{
-			_next = next;
 			_logger = logger;
 		}
 
-		public async Task InvokeAsync(HttpContext context)
+		public async Task InvokeAsync(HttpContext context, RequestDelegate next)
 		{
 			var stopwatch = Stopwatch.StartNew();
 
-
-			await _next(context);
+			await next(context);
 
 			stopwatch.Stop();
 
@@ -30,5 +27,8 @@ namespace Infrastructure.Middlewares
 			_logger.LogInformation($"[Timing] Request to {path} took {elapsedMs} ms.");
 		}
 	}
+
+
+
 
 }

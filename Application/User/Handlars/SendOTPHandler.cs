@@ -1,5 +1,6 @@
 ﻿using Application.User.Commands;
 using Application.User.Reposatories;
+using Contract.User.Request;
 using Contract.User.Response;
 using FluentResults;
 using MediatR;
@@ -24,8 +25,13 @@ namespace Application.User.Handlars
 				return Result.Fail("Invailed command ");
 			}
 
-		
-			var result = await _userRepository.SendOTP(command.Email);
+			var request = new SendOtpRequest
+			{
+				Email = command.Email,
+				Purpose = command.Purpose
+			};
+
+			var result = await _userRepository.SendOTP(request);
 			if (result.IsFailed)
 			{
 				

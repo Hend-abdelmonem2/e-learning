@@ -1,6 +1,7 @@
 ﻿using Application.User.Commands;
 using Application.User.Reposatories;
 using Contract.User.Request;
+using Contract.User.Response;
 using FluentResults;
 using MediatR;
 using Microsoft.Extensions.Logging;
@@ -8,7 +9,7 @@ using Microsoft.Extensions.Logging;
 
 namespace Application.User.Handlars
 {
-	public class ConfirmEmailHandler : IRequestHandler<ConfirmEmailCommand, Result>
+	public class ConfirmEmailHandler : IRequestHandler<ConfirmEmailCommand, Result<OTPResponse>>
 	{
 		private readonly IUserReposatory _userRepository;
 		public ConfirmEmailHandler(IUserReposatory userRepository)
@@ -16,7 +17,7 @@ namespace Application.User.Handlars
 			_userRepository = userRepository;
 
 		}
-		public async Task<Result> Handle(ConfirmEmailCommand command, CancellationToken cancellationToken)
+		public async Task<Result<OTPResponse>> Handle(ConfirmEmailCommand command, CancellationToken cancellationToken)
 		{
 			if (command == null)
 			{
@@ -36,7 +37,7 @@ namespace Application.User.Handlars
 				return Result.Fail(result.Errors);
 			}
 			
-			return Result.Ok();
+			return Result.Ok(result.Value);
 		}
 	}
 

@@ -6,18 +6,16 @@ namespace Application.User.Commands
 {
 	public sealed class ResetPasswordCommand:IRequest<Result> 
 	{
-		public ResetPasswordCommand(string email, string oTP, string newPassword, string confirmPassword)
+		public ResetPasswordCommand(string email, string newPassword, string confirmPassword)
 		{
 			Email = email;
-			OTP = oTP;
 			NewPassword = newPassword;
 			ConfirmPassword = confirmPassword;
 		}
 
 		[Required]
 		public string Email { get; set; } = string.Empty;
-		[Required]
-		public string OTP { get; set; }
+	
 		[Required]
 		public string NewPassword { get; set; }
 

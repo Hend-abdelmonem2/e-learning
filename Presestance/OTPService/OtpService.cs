@@ -1,5 +1,6 @@
 ﻿using Application.common.Email;
 using Domain.Entities.User;
+using DomainShared.Enums;
 using FluentResults;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -23,7 +24,7 @@ namespace Infrastructure.EmailServices
 			_logger = logger;
 		}
 
-		public async Task<Result> SendOtpAsync(AppUser user)
+		public async Task<Result> SendOtpAsync(AppUser user, purpose purpose)
 		{
 			var code = new Random().Next(100000, 999999).ToString();
 
@@ -47,8 +48,70 @@ namespace Infrastructure.EmailServices
 				return Result.Fail(new Error("Failed to generate OTP").CausedBy(ex));
 			}
 
-			var result=	await _emailSender.SendAsync(user.Email, "Confirm your email", $"Your OTP is: {code}");
-				if (result.IsFailed)
+			var subject = purpose switch
+			{
+				purpose.EmailConfirmation => "Confirm your email",
+				purpose.ForgotPassword => "Reset your password",
+				_ => "Your OTP Code"
+			};
+
+			var messageBody = $@"
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='UTF-8'>
+    <style>
+        body {{
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f7;
+            color: #333333;
+            padding: 20px;
+        }}
+        .container {{
+            max-width: 600px;
+            margin: auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }}
+        h2 {{
+            color: #2c3e50;
+        }}
+        .otp-code {{
+            font-size: 24px;
+            font-weight: bold;
+            color: #1abc9c;
+            margin: 20px 0;
+        }}
+        .footer {{
+            font-size: 12px;
+            color: #999999;
+            margin-top: 30px;
+        }}
+    </style>
+</head>
+<body>
+    <div class='container'>
+        <h2>{subject}</h2>
+        <p>Hi {user.UserName},</p>
+        <p>
+            {(
+							purpose == purpose.EmailConfirmation
+							? "Thank you for registering. Please use the OTP code below to confirm your email address:"
+							: "We received a request to reset your password. Please use the OTP code below to proceed:"
+						)}
+        </p>
+        <div class='otp-code'>{code}</div>
+        <p>This code will expire in <strong>10 minutes</strong>. Please do not share it with anyone.</p>
+        <p>If you didn’t request this, you can safely ignore this email.</p>
+    </div>
+</body>
+</html>";
+
+			var result = await _emailSender.SendAsync(user.Email, subject, messageBody);
+
+			if (result.IsFailed)
 				{
 					_logger.LogError("Failed to send OTP email to {Email}", user.Email);
 					return Result.Fail(new Error("Failed to send OTP email").CausedBy(result.Errors));
@@ -68,7 +131,7 @@ namespace Infrastructure.EmailServices
 			}
 
 			var otp = await _db.EmailVerifications
-				.FirstOrDefaultAsync(x => x.UserId == user.Id && x.Code == code && !x.IsUsed);
+				.FirstOrDefaultAsync(x => x.UserId == user.Id && x.Code == code);
 
 			if (otp == null || otp.Expiration < DateTime.UtcNow)
 			{

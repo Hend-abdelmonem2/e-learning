@@ -88,6 +88,30 @@ namespace Persistence.Migrations
                     b.ToTable("AspNetUsers", (string)null);
                 });
 
+            modelBuilder.Entity("Domain.Entities.User.BlacklistEntry", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<DateTime?>("ExpireAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Ip")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.Property<string>("Reason")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Ip");
+
+                    b.ToTable("BlacklistEntries");
+                });
+
             modelBuilder.Entity("Domain.Entities.User.EmailVerification", b =>
                 {
                     b.Property<int>("Id")
@@ -98,7 +122,8 @@ namespace Persistence.Migrations
 
                     b.Property<string>("Code")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(6)
+                        .HasColumnType("nvarchar(6)");
 
                     b.Property<DateTime>("Expiration")
                         .HasColumnType("datetime2");
@@ -114,24 +139,6 @@ namespace Persistence.Migrations
                     b.HasIndex("UserId");
 
                     b.ToTable("EmailVerifications");
-                });
-
-            modelBuilder.Entity("Domain.Entities.User.Permission", b =>
-                {
-                    b.Property<string>("Code")
-                        .HasColumnType("nvarchar(450)");
-
-                    b.Property<string>("Description")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.HasKey("Code");
-
-                    b.ToTable("Permissions");
                 });
 
             modelBuilder.Entity("Domain.Entities.User.RefreshToken", b =>
@@ -153,7 +160,8 @@ namespace Persistence.Migrations
 
                     b.Property<string>("Token")
                         .IsRequired()
-                        .HasColumnType("nvarchar(max)");
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
 
                     b.Property<Guid>("UserId")
                         .HasColumnType("uniqueidentifier");
@@ -163,19 +171,6 @@ namespace Persistence.Migrations
                     b.HasIndex("UserId");
 
                     b.ToTable("RefreshTokens");
-                });
-
-            modelBuilder.Entity("Domain.Entities.User.RolesToPermissions", b =>
-                {
-                    b.Property<Guid>("RoleCode")
-                        .HasColumnType("uniqueidentifier");
-
-                    b.Property<string>("PermissionCode")
-                        .HasColumnType("nvarchar(450)");
-
-                    b.HasKey("RoleCode", "PermissionCode");
-
-                    b.ToTable("RolePermissions");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole<System.Guid>", b =>
@@ -312,7 +307,7 @@ namespace Persistence.Migrations
             modelBuilder.Entity("Domain.Entities.User.EmailVerification", b =>
                 {
                     b.HasOne("Domain.Entities.User.AppUser", "User")
-                        .WithMany()
+                        .WithMany("EmailVerifications")
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
@@ -323,7 +318,7 @@ namespace Persistence.Migrations
             modelBuilder.Entity("Domain.Entities.User.RefreshToken", b =>
                 {
                     b.HasOne("Domain.Entities.User.AppUser", "User")
-                        .WithMany()
+                        .WithMany("RefreshTokens")
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
@@ -380,6 +375,13 @@ namespace Persistence.Migrations
                         .HasForeignKey("UserId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+                });
+
+            modelBuilder.Entity("Domain.Entities.User.AppUser", b =>
+                {
+                    b.Navigation("EmailVerifications");
+
+                    b.Navigation("RefreshTokens");
                 });
 #pragma warning restore 612, 618
         }
