@@ -6,10 +6,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Domain.Entities.Quizzes.ValueObjects
+namespace Domain.Entities.Quizzes
 {
-    public sealed record QuizOption 
+    public class QuizOption : EntityBase
     {
+         
         [ForeignKey("QuizQuestion")]
         public Guid QuizQuestionId { get; set; }
 
@@ -18,9 +19,8 @@ namespace Domain.Entities.Quizzes.ValueObjects
 
         public bool IsCorrect { get; set; } = false;
 
-        // Navigation Properties
+        // Navigation Property
         public QuizQuestion QuizQuestion { get; set; } = null!;
-
-
     }
+
 }

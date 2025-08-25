@@ -1,5 +1,5 @@
 ﻿using Domain.Entities.Quizzes;
-using Domain.Entities.Review;
+using Domain.Entities.Reviews;
 using Domain.Entities.Transactions;
 using Domain.Entities.User;
 using DomainShared.Courses;
@@ -46,7 +46,7 @@ namespace Domain.Entities.Courses
         public ICollection<Certificate> Certificates { get; set; } = new List<Certificate>();
        
 
-        public ICollection<Review.Review> Reviews { get; set; } = new List<Review.Review>();
+        public ICollection<Review> Reviews { get; set; } = new List<Review>();
         public ICollection<Transaction> Transactions { get; set; } = new List<Transaction>();
         public ICollection<InstructorEarning> InstructorEarnings { get; set; } = new List<InstructorEarning>();
 

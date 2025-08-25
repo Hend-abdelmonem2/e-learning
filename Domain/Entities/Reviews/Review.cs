@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Domain.Entities.Review
+namespace Domain.Entities.Reviews
 {
     public class Review : EntityBase
     {
