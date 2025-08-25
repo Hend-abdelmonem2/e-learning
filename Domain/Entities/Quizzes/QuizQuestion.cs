@@ -1,4 +1,4 @@
-﻿using Domain.Entities.Quizzes.ValueObjects;
+﻿
 using DomainShared.Quiz;
 using Microsoft.VisualBasic.FileIO;
 using System;
@@ -13,7 +13,7 @@ namespace Domain.Entities.Quizzes
 {
     public class QuizQuestion : EntityBase
     {
-        [ForeignKey("Quiz")]
+        [ForeignKey(nameof(Quiz))]
         public Guid QuizId { get; set; }
 
         [Required]
@@ -24,9 +24,9 @@ namespace Domain.Entities.Quizzes
 
         public string? CorrectAnswer { get; set; }
 
-        public int Points { get; set; } = 1;
+        public int Points { get; set; }
 
-        public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+        public DateTime CreatedAt { get; set; }
 
         // Navigation Properties
         public Quiz Quiz { get; set; } = null!;
