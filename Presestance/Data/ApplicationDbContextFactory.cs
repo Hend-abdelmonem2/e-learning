@@ -4,23 +4,27 @@ using Microsoft.Extensions.Configuration;
 
 namespace Persistence.Data
 {
+	using Microsoft.EntityFrameworkCore;
+	using Microsoft.EntityFrameworkCore.Design;
+	using Microsoft.Extensions.Configuration;
+	using System.IO;
+
 	public class ApplicationDbContextFactory : IDesignTimeDbContextFactory<ApplicationDbContext>
+	{
+		public ApplicationDbContext CreateDbContext(string[] args)
 		{
-			public ApplicationDbContext CreateDbContext(string[] args)
-			{
-				IConfigurationRoot configuration = new ConfigurationBuilder()
-					.SetBasePath(Directory.GetCurrentDirectory()) 
-					.AddJsonFile("appsettings.json")
-					.Build();
+			IConfigurationRoot configuration = new ConfigurationBuilder()
+				.SetBasePath(Directory.GetCurrentDirectory())
+				.AddJsonFile("appsettings.json") // أو appsettings.Development.json لو بتستخدمه
+				.Build();
 
-				var optionsBuilder = new DbContextOptionsBuilder<ApplicationDbContext>();
-				var connectionString = configuration.GetConnectionString("Constr");
+			var optionsBuilder = new DbContextOptionsBuilder<ApplicationDbContext>();
+			optionsBuilder.UseSqlServer(configuration.GetConnectionString("Constr"));
 
-				optionsBuilder.UseSqlServer(connectionString);
-
-				return new ApplicationDbContext(optionsBuilder.Options);
-			}
+			return new ApplicationDbContext(optionsBuilder.Options);
 		}
-	
+	}
+
+
 
 }

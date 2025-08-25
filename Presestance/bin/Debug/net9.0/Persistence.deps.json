@@ -1348,6 +1348,7 @@
         "dependencies": {
           "DomainShared": "1.0.0",
           "FluentResults": "4.0.0",
+          "MediatR": "13.0.0",
           "Microsoft.Extensions.Identity.Stores": "9.0.7"
         },
         "runtime": {

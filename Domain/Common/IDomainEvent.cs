@@ -1,6 +1,11 @@
-﻿namespace Domain;
+﻿using MediatR;
 
-public interface IDomainEvent
+namespace Domain;
+
+public interface IDomainEvent:INotification
 {
 }
+
+public abstract record DomainEventBase(Guid Id) : IDomainEvent;
+
 

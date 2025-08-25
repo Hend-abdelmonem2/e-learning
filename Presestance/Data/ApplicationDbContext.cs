@@ -5,6 +5,7 @@ using Domain.Entities.Transactions;
 using Domain.Entities.User;
 using Domain.Entities.User.Instructors;
 using Domain.Entities.User.Students;
+using Domain.OutBox;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
@@ -66,10 +67,14 @@ namespace Persistence.Data
         public DbSet<StudentProgress> StudentProgresses { get; set; } = default!;
         public DbSet<StudentQuizAttempt> StudentQuizAttempts { get; set; } = default!;
         public DbSet<StudentSubmission> StudentSubmissions { get; set; } = default!;
-        #endregion
+		#endregion
 
 
-        protected override void OnModelCreating(ModelBuilder builder)
+		#region Outbox Pattern
+        public DbSet<OutBoxMessage> OutboxMessages { get; set; } = default!;
+		#endregion
+
+		protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);
             builder.ApplyConfigurationsFromAssembly(typeof(ApplicationDbContext).Assembly);

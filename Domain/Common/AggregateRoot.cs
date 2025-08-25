@@ -3,7 +3,7 @@
 public abstract class AggregateRoot : EntityBase
 {
 	private readonly List<IDomainEvent> _domainEvents = new();
-	public IReadOnlyList<IDomainEvent> DomainEvents => _domainEvents;
+	public IReadOnlyList<IDomainEvent> GetDomainEvents => _domainEvents;
 
 	protected AggregateRoot(Guid id) : base(id) { }
 	protected AggregateRoot() : base() { }

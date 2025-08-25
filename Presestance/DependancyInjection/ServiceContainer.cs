@@ -19,6 +19,7 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.IdentityModel.Tokens;
 using Persistence.Data;
+using Persistence.Interceptors;
 using Persistence.Reposatories.User;
 using System.IO.Compression;
 using System.Text;
@@ -34,11 +35,15 @@ namespace Persistence.DependancyInjection
 		{
 
 			// Registering the DbContext with SQL Server
-			services.AddDbContext<ApplicationDbContext>(options =>
-			options.UseSqlServer(
-				configuration.GetConnectionString("Constr"),
-				sqlOptions => sqlOptions.MigrationsAssembly(typeof(ApplicationDbContext).Assembly.FullName)
-			));
+			services.AddDbContext<ApplicationDbContext>((sp, options) =>
+			{
+				var interseptor = sp.GetRequiredService<ConvertDomainEventsToOutboxMessageInterceptor>();
+
+				options.UseSqlServer(
+							configuration.GetConnectionString("Constr")
+						).AddInterceptors(interseptor);
+			});
+
 
 			services.AddMemoryCache();
 

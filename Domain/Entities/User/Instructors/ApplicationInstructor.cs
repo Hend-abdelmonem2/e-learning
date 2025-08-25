@@ -9,10 +9,33 @@ using System.Threading.Tasks;
 
 namespace Domain.Entities.User.Instructors
 {
-    public class ApplicationInstructor : EntityBase
+    public sealed class  ApplicationInstructor : AggregateRoot
     {
+		private ApplicationInstructor(Guid id,string firstName, string lastName, string email, 
+            string phoneNumber, string nationalNumber, string? experience, 
+            InstructorStatus status, Guid UserId): base(id)
+		{
+			FirstName = firstName;
+			LastName = lastName;
+			Email = email;
+			PhoneNumber = phoneNumber;
+			NationalNumber = nationalNumber;
+			Experience = experience;
+			Status = status;
+			CreatedAt = DateTime.UtcNow;
+			AppUserId = UserId;
+		}
+        public static ApplicationInstructor Create(string firstName, string lastName, string email,
+            string phoneNumber, string nationalNumber, string? experience,
+            InstructorStatus status, Guid UserId)
+        {
+            return new ApplicationInstructor(Guid.NewGuid(), firstName, lastName, email,
+                phoneNumber, nationalNumber, experience, status, UserId);
+		}
+		private ApplicationInstructor():base() { }
+		
 
-        public string FirstName { get; set; } = null!;
+		public string FirstName { get; set; } = null!;
 
         public string LastName { get; set; } = null!;
         [EmailAddress]

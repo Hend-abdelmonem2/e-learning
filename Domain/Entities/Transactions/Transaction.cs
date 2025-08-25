@@ -41,7 +41,28 @@ namespace Domain.Entities.Transactions
         public AppUser User { get; set; } = null!;
         public Course? Course { get; set; }
 
-        public Transaction() : base() { }
-        public Transaction(Guid id) : base(id) { }
-    }
+        private Transaction() : base() { }
+
+		private Transaction(Guid id,Guid userId, 
+            string? description, float amount, TransactionType type, Guid? courseId, 
+            TransactionStatus status, float balanceAfter, float discount) : base(id)
+		{
+			UserId = userId;
+			TransactionDate = DateTime.UtcNow;
+			Description = description;
+			Amount = amount;
+			Type = type;
+			CourseId = courseId;
+			Status = status;
+			BalanceAfter = balanceAfter;
+			Discount = discount;
+		}
+        public static Transaction Create(Guid userId, 
+            string? description, float amount, TransactionType type, Guid? courseId, 
+            TransactionStatus status, float balanceAfter, float discount = 0)
+        {
+            return new Transaction(Guid.NewGuid(), userId, description, amount, type, courseId, status, balanceAfter, discount);
+		}
+
+	}
 }

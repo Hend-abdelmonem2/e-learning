@@ -3,14 +3,8 @@ using Domain.Entities.Reviews;
 using Domain.Entities.Transactions;
 using Domain.Entities.User;
 using DomainShared.Courses;
-using System;
-using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Transactions;
 using Transaction = Domain.Entities.Transactions.Transaction;
 
 namespace Domain.Entities.Courses
@@ -50,7 +44,24 @@ namespace Domain.Entities.Courses
         public ICollection<Transaction> Transactions { get; set; } = new List<Transaction>();
         public ICollection<InstructorEarning> InstructorEarnings { get; set; } = new List<InstructorEarning>();
 
-        public Course() : base() { }
-        public Course(Guid id) : base(id) { }
-    }
+        private Course() : base() { }
+        private Course(Guid id, Guid instructorId, string title, CourseLevel level, float price, string? description = null, float totalHours = 0, string? videoUrl = null) : base(id)
+        {
+            InstructorId = instructorId;
+            Title = title;
+            Level = level;
+            Price = price;
+            Description = description;
+            TotalHours = totalHours;
+            VideoUrl = videoUrl;
+		}
+
+		public static Course Create(Guid instructorId, string title, CourseLevel level, float price, string? description = null, float totalHours = 0, string? videoUrl = null)
+		{
+			var course = new Course(Guid.NewGuid(),instructorId, title, level, price, description, totalHours, videoUrl);
+		
+			return course;
+		}
+	
+}
 }

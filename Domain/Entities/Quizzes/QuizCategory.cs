@@ -19,8 +19,18 @@ namespace Domain.Entities.Quizzes
         // Navigation Properties
         public ICollection<Quiz> Quizzes { get; set; } = new List<Quiz>();
 
-        public QuizCategory() : base() { }
-        public QuizCategory(Guid id) : base(id) { }
+        private QuizCategory() : base() { }
+        private QuizCategory(Guid id,string name,string? description) : base(id)
+        {
+            Name = name;
+            Description = description;
+            CreatedAt = DateTime.UtcNow;
+		}
+        public static QuizCategory Create(string name, string? description = null)
+        {
+            return new QuizCategory(Guid.NewGuid(), name, description);
+		}
 
-    }
+
+	}
 }
