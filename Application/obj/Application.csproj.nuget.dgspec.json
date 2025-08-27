@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\my projects\\EDU_PRJ\\Application\\Application.csproj": {}
+    "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Application\\Application.csproj": {}
   },
   "projects": {
-    "D:\\my projects\\EDU_PRJ\\Application\\Application.csproj": {
+    "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Application\\Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\my projects\\EDU_PRJ\\Application\\Application.csproj",
+        "projectUniqueName": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Application\\Application.csproj",
         "projectName": "Application",
-        "projectPath": "D:\\my projects\\EDU_PRJ\\Application\\Application.csproj",
-        "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "D:\\my projects\\EDU_PRJ\\Application\\obj\\",
+        "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Application\\Application.csproj",
+        "packagesPath": "C:\\Users\\Hend\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dell\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Hend\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -32,11 +32,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\my projects\\EDU_PRJ\\Contract\\Contract.csproj": {
-                "projectPath": "D:\\my projects\\EDU_PRJ\\Contract\\Contract.csproj"
+              "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Contract\\Contract.csproj": {
+                "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Contract\\Contract.csproj"
               },
-              "D:\\my projects\\EDU_PRJ\\Domain\\Domain.csproj": {
-                "projectPath": "D:\\my projects\\EDU_PRJ\\Domain\\Domain.csproj"
+              "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Domain\\Domain.csproj"
               }
             }
           }
@@ -94,24 +94,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\my projects\\EDU_PRJ\\Contract\\Contract.csproj": {
+    "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Contract\\Contract.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\my projects\\EDU_PRJ\\Contract\\Contract.csproj",
+        "projectUniqueName": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Contract\\Contract.csproj",
         "projectName": "Contract",
-        "projectPath": "D:\\my projects\\EDU_PRJ\\Contract\\Contract.csproj",
-        "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "D:\\my projects\\EDU_PRJ\\Contract\\obj\\",
+        "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Contract\\Contract.csproj",
+        "packagesPath": "C:\\Users\\Hend\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Contract\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dell\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Hend\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -126,8 +126,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\my projects\\EDU_PRJ\\DomainShared\\DomainShared.csproj": {
-                "projectPath": "D:\\my projects\\EDU_PRJ\\DomainShared\\DomainShared.csproj"
+              "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\DomainShared.csproj": {
+                "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\DomainShared.csproj"
               }
             }
           }
@@ -169,24 +169,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\my projects\\EDU_PRJ\\DomainShared\\DomainShared.csproj": {
+    "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\DomainShared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\my projects\\EDU_PRJ\\DomainShared\\DomainShared.csproj",
+        "projectUniqueName": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\DomainShared.csproj",
         "projectName": "DomainShared",
-        "projectPath": "D:\\my projects\\EDU_PRJ\\DomainShared\\DomainShared.csproj",
-        "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "D:\\my projects\\EDU_PRJ\\DomainShared\\obj\\",
+        "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\DomainShared.csproj",
+        "packagesPath": "C:\\Users\\Hend\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dell\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Hend\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -234,24 +234,24 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "D:\\my projects\\EDU_PRJ\\Domain\\Domain.csproj": {
+    "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\my projects\\EDU_PRJ\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "D:\\my projects\\EDU_PRJ\\Domain\\Domain.csproj",
-        "packagesPath": "C:\\Users\\dell\\.nuget\\packages\\",
-        "outputPath": "D:\\my projects\\EDU_PRJ\\Domain\\obj\\",
+        "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Domain\\Domain.csproj",
+        "packagesPath": "C:\\Users\\Hend\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\dell\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Hend\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -266,8 +266,8 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "D:\\my projects\\EDU_PRJ\\DomainShared\\DomainShared.csproj": {
-                "projectPath": "D:\\my projects\\EDU_PRJ\\DomainShared\\DomainShared.csproj"
+              "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\DomainShared.csproj": {
+                "projectPath": "C:\\Users\\Hend\\Desktop\\E-Learning\\Edu\\DomainShared\\DomainShared.csproj"
               }
             }
           }
@@ -317,7 +317,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

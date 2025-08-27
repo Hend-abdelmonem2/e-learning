@@ -1,6 +1,12 @@
 ﻿using Application.Behavoirs;
 using Application.common;
 using Application.common.Email;
+using Application.Question;
+using Application.Question.Repos;
+using Application.Question.Services;
+using Application.Review;
+using Application.Review.Repos;
+using Application.Review.Services;
 using Application.User;
 using Application.User.Abstraction;
 using Application.User.Reposatories;
@@ -20,6 +26,8 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.IdentityModel.Tokens;
 using Persistence.Data;
 using Persistence.Interceptors;
+using Persistence.Reposatories.Questions;
+using Persistence.Reposatories.Review;
 using Persistence.Reposatories.User;
 using System.IO.Compression;
 using System.Text;
@@ -106,6 +114,11 @@ namespace Persistence.DependancyInjection
 
 			services.AddScoped<IUserAppService, UserAppService>();
 			services.AddScoped<IUserReposatory, UserReposatory>();
+			services.AddScoped<IReviewRepository,ReviewRepository>();
+			services.AddScoped<ICourseRepository, CourseRepository>();
+			services.AddScoped<IQuestionRepository,QuestionRepository>();
+			services.AddScoped<IReviewAppService,ReviewAppService>();
+			services.AddScoped<IQuestionAppService, QuestionAppService>();
 
 
 
